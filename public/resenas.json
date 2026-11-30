@@ -2,23 +2,31 @@
   "meta": {
     "negocio": "Gestor La Plata",
     "matricula": "10001 PBA",
-    "total": 492,
+    "total": 493,
     "promedio": 4.98,
     "distribucion": {
       "1": 2,
       "2": 0,
       "3": 0,
       "4": 1,
-      "5": 489
+      "5": 490
     },
-    "conTexto": 445,
-    "respondidas": 487,
+    "conTexto": 446,
+    "respondidas": 488,
     "desde": "2022-02-02",
-    "hasta": "2026-11-27",
+    "hasta": "2026-11-28",
     "fuente": "Google Business Profile vía Google Takeout",
-    "exportado": "2026-11-27"
+    "exportado": "2026-11-30"
   },
   "resenas": [
+    {
+      "fecha": "2026-11-28",
+      "cliente": "Daniel Sosa",
+      "estrellas": 5,
+      "texto": "excelente atención, claridad en el detalle de la explicación del tramite solicitado rapidez y eficiencia y seguimiento en la gestión del mismo muy recomendable!!!",
+      "respuesta": "Daniel, muchas gracias por tus palabras! Ha sido un placer ayudate. Estamos en contacto para futuras gestiones. Saludos!",
+      "fechaRespuesta": "2026-11-30"
+    },
     {
       "fecha": "2026-11-27",
       "cliente": "Ricardo Murillo",
