@@ -162,10 +162,25 @@
     }).observe(document.body, { childList: true, subtree: true });
   }
 
+  // El título de la pestaña: Google también lo traduce y ahí no se puede
+  // marcar un pedazo. Si el título traducido perdió la marca, vuelve el
+  // original en castellano (la pestaña es lo de menos; la marca, no).
+  function protegerTitulo() {
+    var tituloEs = MARCAS.test(document.title) ? document.title : '';
+    var t = document.querySelector('title');
+    if (!t) return;
+    new MutationObserver(function () {
+      var ahora = document.title;
+      if (MARCAS.test(ahora)) tituloEs = ahora;
+      else if (tituloEs && ahora !== tituloEs) document.title = tituloEs;
+    }).observe(t, { childList: true, characterData: true, subtree: true });
+  }
+
   function cargarTraductor() {
     arreglarReact();
     protegerMarcas();
     vigilarMarcas();
+    protegerTitulo();
     document.documentElement.setAttribute('lang', actual);
     var donde = document.createElement('div');
     donde.id = 'glpTraductor';
