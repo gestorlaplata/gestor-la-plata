@@ -241,6 +241,9 @@
     estUno:       ['Estimado para el {a}','Expected on {a}','Previsto para {a}'],
     estDos:       ['Estimado entre el {a} y el {b}','Expected between {a} and {b}','Previsto entre {a} e {b}'],
     listoTit:     ['Tu trámite está listo','Your application is ready','Seu trâmite está pronto'],
+    bloqTit:      ['Seguimiento bloqueado','Tracking locked','Acompanhamento bloqueado'],
+    bloqPill:     ['Bloqueado','Locked','Bloqueado'],
+    saldoBloq:    ['Queda un saldo pendiente de $ {a}. Cuando lo abones se habilita el estado en el Registro y la descarga.','There is an outstanding balance of $ {a}. Once it is paid, the Registry status and the download will be enabled.','Há um saldo pendente de $ {a}. Assim que for pago, o status no Registro e o download serão liberados.'],
     saldo:        ['Queda un saldo pendiente de $ {a}. Apenas lo abonás te habilitamos la descarga acá mismo.','There is an outstanding balance of $ {a}. As soon as it’s paid, the download will be enabled right here.','Há um saldo pendente de $ {a}. Assim que for pago, liberamos o download aqui mesmo.'],
     abonar:       ['Escribinos para abonarlo','Message us to pay it','Fale com a gente para pagar'],
     ultAct:       ['Última actualización: ','Last update: ','Última atualização: '],
@@ -500,6 +503,11 @@
     var pill = $('rPill');
     pill.className = 'pill ' + pl[0];
     pill.textContent = T(pl[1]);
+    // Con saldo pendiente no se muestra en qué anda el trámite: queda
+    // bloqueado hasta que se abone (lo pidió Santi). Si ya está listo, se
+    // dice que está listo, pero sin el informe.
+    var bloq = !!d.debe && d.estado !== 'listo';
+    if (bloq){ pill.className = 'pill obs'; pill.textContent = T('bloqPill'); }
 
     PASOS = (d.pasos && d.pasos.length) ? d.pasos : PASOS_DEF;
     // Bajo la marca va el rubro del trámite que se está consultando: una
@@ -510,7 +518,7 @@
     var alerta = (d.estado === 'observado' || d.estado === 'demora');
     var ol = $('rPasos');
     ol.innerHTML = '';
-    for (var i = 0; i < PASOS.length; i++){
+    for (var i = 0; i < (bloq ? 0 : PASOS.length); i++){
       var n = i + 1;
       var li = document.createElement('li');
       var clase = (n < paso) ? 'ok' : (n === paso ? 'now' : '');
@@ -569,10 +577,10 @@
       av.className = 'deuda';
       var t1 = document.createElement('div');
       t1.className = 'dtit';
-      t1.textContent = T('listoTit');
+      t1.textContent = bloq ? ('🔒 ' + T('bloqTit')) : T('listoTit');
       var t2 = document.createElement('div');
       t2.className = 'dtxt';
-      t2.textContent = T('saldo', miles(d.debe));
+      t2.textContent = bloq ? T('saldoBloq', miles(d.debe)) : T('saldo', miles(d.debe));
       av.appendChild(t1); av.appendChild(t2);
       cl.appendChild(av);
       var wd = document.createElement('a');
