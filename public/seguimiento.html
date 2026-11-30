@@ -37,6 +37,9 @@
   .brand{display:flex; align-items:center; gap:10px; margin-bottom:22px}
   .brand .dot{width:34px; height:34px; border-radius:9px; background:var(--navy); color:#fff;
     display:grid; place-items:center; font-family:'Poppins',sans-serif; font-weight:700; font-size:15px}
+  .lang{margin-left:auto; display:flex; gap:2px; background:#fff; border:1px solid var(--line); border-radius:999px; padding:3px}
+  .lang button{border:0; background:transparent; color:var(--slate); font:600 12px/1 'Inter',sans-serif; padding:6px 9px; border-radius:999px; cursor:pointer; letter-spacing:.03em}
+  .lang button[aria-pressed="true"]{background:var(--navy); color:#fff}
   .brand b{font-family:'Poppins',sans-serif; font-size:15px; letter-spacing:-.01em}
   .brand span{display:block; font-size:11.5px; color:var(--slate); font-weight:400; letter-spacing:.02em}
   .card{background:#fff; border:1px solid var(--line); border-radius:14px; padding:22px;
@@ -157,19 +160,20 @@
   <div class="brand">
     <div class="dot">GLP</div>
     <div><b>Gestor La Plata</b><span id="rubro">Trámites registrales</span></div>
+    <div class="lang" role="group" aria-label="Idioma / Language / Idioma"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button><button type="button" data-lang="pt" aria-pressed="false">PT</button></div>
   </div>
 
   <div class="card">
-    <h1>Seguí tu trámite</h1>
-    <p class="sub">Ingresá el número que te dimos y tu apellido.</p>
+    <h1 id="iTit">Seguí tu trámite</h1>
+    <p class="sub" id="iSub">Ingresá el número que te dimos y tu apellido.</p>
 
     <form id="f" autocomplete="off">
       <div class="field">
-        <label for="oblea">N° de seguimiento <span class="hint">— los números de tu oblea, sin la barra</span></label>
+        <label for="oblea" id="iLOb">N° de seguimiento <span class="hint">— los números de tu oblea, sin la barra</span></label>
         <input id="oblea" name="oblea" inputmode="numeric" placeholder="19440205" required>
       </div>
       <div class="field">
-        <label for="ape">Apellido <span class="hint">— del titular; si no entra, probá con el nombre</span></label>
+        <label for="ape" id="iLApe">Apellido <span class="hint">— del titular; si no entra, probá con el nombre</span></label>
         <input id="ape" name="ape" placeholder="Pérez" required>
       </div>
       <button class="go" id="btn" type="submit">Consultar</button>
@@ -194,13 +198,178 @@
   </div>
 
   <footer>
-    ¿Dudas? <a href="https://wa.me/5492214886197" id="waFoot">Escribinos por WhatsApp</a>
+    <span id="iDudas">¿Dudas?</span> <a href="https://wa.me/5492214886197" id="waFoot">Escribinos por WhatsApp</a>
   </footer>
 </div>
 
 <script>
 (function(){
   'use strict';
+
+  // ==================================================================
+  // IDIOMA: castellano, inglés y portugués
+  // ==================================================================
+  // La página se lee en el idioma del teléfono del cliente (si es inglés o
+  // portugués) o en el que elija con ES · EN · PT arriba a la derecha; la
+  // elección queda guardada. Los textos del trámite (tipo, paso, estado)
+  // vienen en castellano desde la app y se traducen acá con un diccionario
+  // fijo: si aparece uno que no está, se muestra en castellano, que es
+  // mejor que mostrar cualquier cosa. Lo que viene del Registro o de Drive
+  // (nombres de archivos, mensajes de error del script) no se traduce.
+  var IDIOMAS = ['es','en','pt'];
+  var TX = {
+    titulo:       ['Seguí tu trámite','Track your application','Acompanhe seu trâmite'],
+    sub:          ['Ingresá el número que te dimos y tu apellido.','Enter the number we gave you and your last name.','Digite o número que passamos para você e seu sobrenome.'],
+    lOblea:       ['N° de seguimiento <span class="hint">— los números de tu oblea, sin la barra</span>','Tracking number <span class="hint">— the digits on your receipt, without the slash</span>','N° de acompanhamento <span class="hint">— os números do seu comprovante, sem a barra</span>'],
+    lApe:         ['Apellido <span class="hint">— del titular; si no entra, probá con el nombre</span>','Last name <span class="hint">— of the applicant; if it doesn’t work, try the first name</span>','Sobrenome <span class="hint">— do titular; se não funcionar, tente com o nome</span>'],
+    consultar:    ['Consultar','Check status','Consultar'],
+    buscando:     ['Buscando…','Searching…','Buscando…'],
+    dudas:        ['¿Dudas?','Questions?','Dúvidas?'],
+    escribinos:   ['Escribinos por WhatsApp','Message us on WhatsApp','Fale com a gente no WhatsApp'],
+    servicio:     ['Un servicio de Gestor La Plata','A Gestor La Plata service','Um serviço da Gestor La Plata'],
+    nro:          ['N° ','No. ','N° '],
+    tramite:      ['Trámite registral','Registry procedure','Trâmite registral'],
+    p_recibido:   ['Recibida','Received','Recebido'],
+    p_proceso:    ['En proceso','In progress','Em andamento'],
+    p_demora:     ['Demorada','Delayed','Atrasado'],
+    p_salida:     ['Casi listo','Almost ready','Quase pronto'],
+    p_observado:  ['Necesita una corrección','Needs a correction','Precisa de uma correção'],
+    p_listo:      ['Listo','Ready','Pronto'],
+    dia1:         ['día hábil','business day','dia útil'],
+    dias:         ['días hábiles','business days','dias úteis'],
+    rango:        ['{a} a {b} días hábiles','{a} to {b} business days','{a} a {b} dias úteis'],
+    estUno:       ['Estimado para el {a}','Expected on {a}','Previsto para {a}'],
+    estDos:       ['Estimado entre el {a} y el {b}','Expected between {a} and {b}','Previsto entre {a} e {b}'],
+    listoTit:     ['Tu trámite está listo','Your application is ready','Seu trâmite está pronto'],
+    saldo:        ['Queda un saldo pendiente de $ {a}. Apenas lo abonás te habilitamos la descarga acá mismo.','There is an outstanding balance of $ {a}. As soon as it’s paid, the download will be enabled right here.','Há um saldo pendente de $ {a}. Assim que for pago, liberamos o download aqui mesmo.'],
+    abonar:       ['Escribinos para abonarlo','Message us to pay it','Fale com a gente para pagar'],
+    ultAct:       ['Última actualización: ','Last update: ','Última atualização: '],
+    verInf:       ['Ver / descargar el informe','View / download the report','Ver / baixar o relatório'],
+    verReg:       ['Ver estado en el Registro','Check status at the Registry','Ver status no Registro'],
+    infListo:     ['Tu informe está listo — escribinos para que te lo pasemos','Your report is ready — message us and we’ll send it','Seu relatório está pronto — fale com a gente para enviarmos'],
+    consWA:       ['Consultar por WhatsApp','Ask on WhatsApp','Perguntar pelo WhatsApp'],
+    carpeta:      ['Abrir tu carpeta con los archivos','Open your folder with the files','Abrir sua pasta com os arquivos'],
+    copiado:      ['Copiado','Copied','Copiado'],
+    copiar:       ['Copiar','Copy','Copiar'],
+    expTit:       ['Seguilo también en el sistema de la Provincia','You can also track it in the Province’s system','Acompanhe também no sistema da Província'],
+    expIntro:     ['Tu trámite ya está ingresado y tiene número de expediente. Podés consultarlo vos mismo en el sistema oficial, completando estos datos:','Your application has been filed and has a case number. You can look it up yourself in the official system (in Spanish) with these details:','Seu trâmite já foi protocolado e tem número de processo. Você pode consultá-lo no sistema oficial (em espanhol) com estes dados:'],
+    expTilde:     ['Tildá la opción <b>«Mi número de expediente empieza con EX»</b>.','Tick the option <b>«Mi número de expediente empieza con EX»</b> (my case number starts with EX).','Marque a opção <b>«Mi número de expediente empieza con EX»</b> (meu número de processo começa com EX).'],
+    expAnio:      ['Año de caratulación:','Year (Año de caratulación):','Ano (Año de caratulación):'],
+    expNum:       ['Número de expediente:','Case number (Número de expediente):','Número do processo (Número de expediente):'],
+    expRep:       ['Repartición:','Office (Repartición):','Repartição (Repartición):'],
+    expSinCampos: ['Completá el formulario con los datos de tu expediente. Tildá la opción «Mi número de expediente empieza con EX».','Fill in the form with your case details. Tick the option «Mi número de expediente empieza con EX».','Preencha o formulário com os dados do seu processo. Marque a opção «Mi número de expediente empieza con EX».'],
+    expIr:        ['Ir a la consulta de expedientes','Go to the case lookup','Ir para a consulta de processos'],
+    archTit:      ['Tus archivos','Your files','Seus arquivos'],
+    archCap:      ['Todo lo de tus trámites, en un solo lugar. Los guardamos acá para que no tengas que buscarlos en el chat.','Everything from your applications, in one place. We keep it here so you don’t have to dig through the chat.','Tudo dos seus trâmites, em um só lugar. Guardamos aqui para você não ter que procurar no chat.'],
+    archivo:      ['Archivo','File','Arquivo'],
+    nuevo:        ['Nuevo','New','Novo'],
+    ver:          ['Ver','View','Ver'],
+    descargar:    ['Descargar','Download','Baixar'],
+    mailTit:      ['¿Preferís que te los mandemos por mail?','Would you rather we email them to you?','Prefere que enviemos por e-mail?'],
+    mailSub:      ['Se envían los archivos que seleccionás arriba.','We’ll send the files you select above.','Enviamos os arquivos que você selecionar acima.'],
+    mailPh:       ['tunombre@mail.com','yourname@mail.com','seunome@mail.com'],
+    mailBtn:      ['Enviármelos','Send them to me','Enviar para mim'],
+    mailMal:      ['Revisá el mail, parece que falta algo.','Check the email address, something seems to be missing.','Confira o e-mail, parece que falta algo.'],
+    mailNada:     ['Marcá al menos un archivo.','Select at least one file.','Marque pelo menos um arquivo.'],
+    enviando:     ['Enviando…','Sending…','Enviando…'],
+    mailOk:       ['✓ Listo, te lo mandamos a {a}. Si no lo ves, mirá en spam.','✓ Done, we sent it to {a}. If you don’t see it, check your spam folder.','✓ Pronto, enviamos para {a}. Se não encontrar, confira o spam.'],
+    mailOkLinks:  ['✓ Listo, te lo mandamos a {a}. Como pesaban bastante, el mail lleva los enlaces de descarga.','✓ Done, we sent it to {a}. Since the files were large, the email includes download links.','✓ Pronto, enviamos para {a}. Como os arquivos eram grandes, o e-mail leva os links para baixar.'],
+    mailErr:      ['No se pudo enviar. Escribinos por WhatsApp.','We couldn’t send it. Message us on WhatsApp.','Não foi possível enviar. Fale com a gente no WhatsApp.'],
+    resTit:       ['¿Cómo te fue con nosotros?','How was your experience with us?','Como foi sua experiência conosco?'],
+    resTxt:       ['Si te sirvió, contáselo a alguien más. Nos ayuda mucho y te lleva un minuto.','If we helped, let others know. It helps us a lot and takes a minute.','Se ajudamos, conte para outras pessoas. Ajuda muito e leva um minuto.'],
+    resBtn:       ['⭐ Dejar mi opinión en Google','⭐ Leave a Google review','⭐ Deixar minha avaliação no Google'],
+    otrosTit:     ['Tus otros trámites','Your other applications','Seus outros trâmites'],
+    otroUno:      ['Tenés otro trámite con nosotros.','You have one more application with us.','Você tem outro trâmite conosco.'],
+    otrosN:       ['Tenés {a} trámites más con nosotros.','You have {a} more applications with us.','Você tem mais {a} trâmites conosco.'],
+    verInfMini:   ['Ver / descargar el informe →','View / download the report →','Ver / baixar o relatório →'],
+    verRegMini:   ['Ver estado en el Registro →','Check status at the Registry →','Ver status no Registro →'],
+    errNro:       ['Revisá el número de seguimiento: son solo números, por ejemplo <b>19440205</b>.','Check the tracking number: digits only, for example <b>19440205</b>.','Confira o número de acompanhamento: só números, por exemplo <b>19440205</b>.'],
+    errApe:       ['Escribí el apellido del titular de la solicitud.','Enter the applicant’s last name.','Digite o sobrenome do titular da solicitação.'],
+    noEsta:       ['No encontramos un trámite con esos datos.<br><br>Verificá que el <b>número</b> esté completo (son todos los dígitos de la oblea, incluido el último, el que va después de la barra) y que el <b>nombre</b> sea el del titular de la solicitud. Probá también con el nombre y el apellido completos. Si sigue sin aparecer, <a href="{a}" target="_blank" rel="noopener">escribinos por WhatsApp</a> y lo vemos.',
+                   'We couldn’t find an application with those details.<br><br>Make sure the <b>number</b> is complete (all the digits on the receipt, including the last one after the slash) and that the <b>name</b> is the applicant’s. Also try the full first and last name. If it still doesn’t show up, <a href="{a}" target="_blank" rel="noopener">message us on WhatsApp</a> and we’ll look into it.',
+                   'Não encontramos um trâmite com esses dados.<br><br>Confira se o <b>número</b> está completo (todos os dígitos do comprovante, inclusive o último, depois da barra) e se o <b>nome</b> é o do titular da solicitação. Tente também com nome e sobrenome completos. Se continuar sem aparecer, <a href="{a}" target="_blank" rel="noopener">fale com a gente no WhatsApp</a> e verificamos.']
+  };
+  // Lo que manda la app dentro de cada trámite. La clave va sin tildes ni
+  // mayúsculas, para que «Inscripcion de divorcio» y «Inscripción de
+  // divorcio» caigan en la misma.
+  var DATOS = {
+    'copia de dominio':            ['Title copy','Cópia de domínio'],
+    'informe de dominio':          ['Title report','Relatório de domínio'],
+    'antecedente':                 ['Title history','Antecedente dominial'],
+    'indice de titularidad':       ['Ownership index','Índice de titularidade'],
+    'partida de nacimiento':       ['Birth certificate','Certidão de nascimento'],
+    'partida de defuncion':        ['Death certificate','Certidão de óbito'],
+    'partida de matrimonio':       ['Marriage certificate','Certidão de casamento'],
+    'partida':                     ['Certificate','Certidão'],
+    'comunicado':                  ['Registry notice (Comunicado)','Comunicado ao Registro'],
+    'informe de inhibicion':       ['Restraint report (Inhibición)','Relatório de inibição'],
+    'informe de cesion':           ['Assignment report (Cesión)','Relatório de cessão'],
+    'suspension':                  ['Suspension','Suspensão'],
+    'otros':                       ['Other','Outros'],
+    'inscripcion de divorcio':     ['Divorce registration','Averbação de divórcio'],
+    'inscripcion divorcio':        ['Divorce registration','Averbação de divórcio'],
+    'valuacion fiscal':            ['Tax valuation','Avaliação fiscal'],
+    'copia de plano':              ['Plan copy','Cópia de planta'],
+    'tramite registral':           ['Registry procedure','Trâmite registral'],
+    'tramites registrales':        ['Registry procedures','Trâmites registrais'],
+    'registro de las personas':    ['Civil Registry','Registro Civil'],
+    'solicitud recibida':          ['Request received','Solicitação recebida'],
+    'ingresada en el registro de la propiedad': ['Filed at the Property Registry','Protocolada no Registro de Imóveis'],
+    'informe emitido por el registro': ['Report issued by the Registry','Relatório emitido pelo Registro'],
+    'informe disponible':          ['Report available','Relatório disponível'],
+    'informe listo':               ['Report ready','Relatório pronto'],
+    'partida lista':               ['Certificate ready','Certidão pronta'],
+    'acta encontrada':             ['Record found','Certidão encontrada'],
+    'buscando el acta en el registro de las personas': ['Searching for the record at the Civil Registry','Buscando a certidão no Registro Civil'],
+    'ingresada en catastro (arba)': ['Filed at the Cadastre (ARBA)','Protocolada no Cadastro (ARBA)'],
+    'informe emitido por catastro': ['Report issued by the Cadastre','Relatório emitido pelo Cadastro'],
+    'preparando la documentacion': ['Preparing the documents','Preparando a documentação'],
+    'ingresado en el registro de las personas': ['Filed at the Civil Registry','Protocolado no Registro Civil'],
+    'ingresado en el registro':    ['Filed at the Registry','Protocolado no Registro'],
+    'inscripcion terminada':       ['Registration completed','Registro concluído'],
+    'informe emitido — lo estamos retirando': ['Report issued — we’re picking it up','Relatório emitido — estamos retirando'],
+    'el registro hizo una observacion — te vamos a contactar': ['The Registry raised an issue — we’ll contact you','O Registro fez uma observação — vamos entrar em contato'],
+    'catastro hizo una observacion — te vamos a contactar': ['The Cadastre raised an issue — we’ll contact you','O Cadastro fez uma observação — vamos entrar em contato'],
+    'hubo una observacion — te vamos a contactar': ['There was an issue — we’ll contact you','Houve uma observação — vamos entrar em contato'],
+    'el registro no encontro el acta — te vamos a contactar': ['The Registry couldn’t find the record — we’ll contact you','O Registro não encontrou a certidão — vamos entrar em contato'],
+    'demorado en el registro — lo estamos reclamando': ['Delayed at the Registry — we’re following up','Atrasado no Registro — estamos cobrando'],
+    'demorado en catastro — lo estamos reclamando': ['Delayed at the Cadastre — we’re following up','Atrasado no Cadastro — estamos cobrando'],
+    'el libro no esta disponible — lo estamos gestionando': ['The record book isn’t available — we’re working on it','O livro não está disponível — estamos resolvendo'],
+    'simple':                      ['Standard','Simples'],
+    'urgente':                     ['Urgent','Urgente'],
+    'expres':                      ['Express','Expresso'],
+    'unica modalidad':             ['Single option','Modalidade única'],
+    'unica modalidad - 24 hs habiles': ['Single option - 24 business hours','Modalidade única - 24 horas úteis'],
+    'desde el ingreso al registro': ['from filing at the Registry','a partir do protocolo no Registro']
+  };
+  var LANG = 'es';
+  function claveTx(s){
+    return String(s==null?'':s).normalize('NFD').replace(/[̀-ͯ]/g,'')
+      .toLowerCase().replace(/\s+/g,' ').trim();
+  }
+  // T: los textos de la página.  {a} y {b} se reemplazan.
+  function T(k, a, b){
+    var f = TX[k]; if (!f) return k;
+    var s = f[IDIOMAS.indexOf(LANG)] || f[0];
+    return s.replace('{a}', a == null ? '' : a).replace('{b}', b == null ? '' : b);
+  }
+  // TD: lo que viene en el archivo del trámite.
+  function TD(s){
+    if (LANG === 'es' || !s) return s;
+    var f = DATOS[claveTx(s)];
+    return f ? f[LANG === 'en' ? 0 : 1] : s;
+  }
+  function idiomaInicial(){
+    var q = '';
+    try { q = (new URLSearchParams(location.search)).get('lang') || ''; } catch(e){}
+    if (IDIOMAS.indexOf(q) >= 0) return q;
+    try { var g = localStorage.getItem('glp_idioma'); if (IDIOMAS.indexOf(g) >= 0) return g; } catch(e){}
+    var n = String((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase();
+    if (n.indexOf('en') === 0) return 'en';
+    if (n.indexOf('pt') === 0) return 'pt';
+    return 'es';
+  }
+
 
   // ==================================================================
   // CÓMO SE ENCUENTRA EL TRÁMITE
@@ -298,12 +467,12 @@
   ];
   var PASOS = PASOS_DEF;
   var PILL = {
-    recibido:  ['espera','Recibida'],
-    proceso:   ['espera','En proceso'],
-    demora:    ['demora','Demorada'],
-    salida:    ['espera','Casi listo'],
-    observado: ['obs','Necesita una corrección'],
-    listo:     ['listo','Listo']
+    recibido:  ['espera','p_recibido'],
+    proceso:   ['espera','p_proceso'],
+    demora:    ['demora','p_demora'],
+    salida:    ['espera','p_salida'],
+    observado: ['obs','p_observado'],
+    listo:     ['listo','p_listo']
   };
 
   var $ = function(id){ return document.getElementById(id); };
@@ -322,19 +491,21 @@
     return p[2] + '/' + p[1] + '/' + p[0];
   }
 
+  var _ultimo = null;   // el último trámite mostrado: al cambiar de idioma se vuelve a dibujar
   function pintar(d){
-    $('rOb').textContent = 'N° ' + (d.oblea || '');
-    $('rTipo').textContent = d.tipo || 'Trámite registral';
+    _ultimo = d;
+    $('rOb').textContent = T('nro') + (d.oblea || '');
+    $('rTipo').textContent = TD(d.tipo) || T('tramite');
     var pl = PILL[d.estado] || PILL.proceso;
     var pill = $('rPill');
     pill.className = 'pill ' + pl[0];
-    pill.textContent = pl[1];
+    pill.textContent = T(pl[1]);
 
     PASOS = (d.pasos && d.pasos.length) ? d.pasos : PASOS_DEF;
     // Bajo la marca va el rubro del trámite que se está consultando: una
     // inscripción de divorcio no es un trámite registral.
     var rb = $('rubro');
-    if (rb && d.rubro) rb.textContent = d.rubro;
+    if (rb && d.rubro) rb.textContent = TD(d.rubro);
     var paso = Number(d.paso) || 1;
     var alerta = (d.estado === 'observado' || d.estado === 'demora');
     var ol = $('rPasos');
@@ -352,7 +523,7 @@
       mk.textContent = (clase.indexOf('ok') === 0) ? '✓' : (n === paso ? '•' : n);
       var tx = document.createElement('div');
       tx.className = 'ptxt';
-      tx.textContent = PASOS[i];
+      tx.textContent = TD(PASOS[i]);
       var nota = function(t){
         if (!t) return;
         var e = document.createElement('div');
@@ -360,7 +531,7 @@
         e.textContent = t;
         tx.appendChild(e);
       };
-      if (n === paso && d.texto && d.texto !== PASOS[i]) nota(d.texto);
+      if (n === paso && d.texto && d.texto !== PASOS[i]) nota(TD(d.texto));
       // La fecha en que el trámite llegó a este paso. El primero siempre la
       // tiene (es cuando se pidió); los demás, desde que se empezó a anotar.
       var fp = (d.fechas && d.fechas[n]) || (i === 0 ? d.fecha : '');
@@ -369,19 +540,19 @@
       // la fecha estimada que sale de él.
       if (n === PASOS.length && d.estado !== 'listo'){
         if (d.plazo && d.plazo.max){
-          var pz = d.plazo.txt || (d.plazo.mod + ' · ' + (d.plazo.min === d.plazo.max
-            ? (d.plazo.max + ' día' + (d.plazo.max === 1 ? '' : 's') + ' hábil' + (d.plazo.max === 1 ? '' : 'es'))
-            : (d.plazo.min + ' a ' + d.plazo.max + ' días hábiles')));
+          var pz = TD(d.plazo.txt) || (TD(d.plazo.mod) + ' · ' + (d.plazo.min === d.plazo.max
+            ? (d.plazo.max + ' ' + T(d.plazo.max === 1 ? 'dia1' : 'dias'))
+            : T('rango', d.plazo.min, d.plazo.max)));
           // Algunos plazos no se cuentan desde que el cliente lo pide sino
           // desde que el trámite entra al organismo: hay que aclararlo o la
           // cuenta no le va a cerrar.
-          if (d.plazo.nota) pz += ' ' + d.plazo.nota;
+          if (d.plazo.nota) pz += ' ' + TD(d.plazo.nota);
           nota(pz);
         }
         if (d.est && d.est.min){
           nota(d.est.min === d.est.max
-            ? ('Estimado para el ' + fechaLinda(d.est.min))
-            : ('Estimado entre el ' + fechaLinda(d.est.min) + ' y el ' + fechaLinda(d.est.max)));
+            ? T('estUno', fechaLinda(d.est.min))
+            : T('estDos', fechaLinda(d.est.min), fechaLinda(d.est.max)));
         }
       }
       li.appendChild(mk); li.appendChild(tx);
@@ -398,20 +569,19 @@
       av.className = 'deuda';
       var t1 = document.createElement('div');
       t1.className = 'dtit';
-      t1.textContent = 'Tu trámite está listo';
+      t1.textContent = T('listoTit');
       var t2 = document.createElement('div');
       t2.className = 'dtxt';
-      t2.textContent = 'Queda un saldo pendiente de $ ' + miles(d.debe)
-        + '. Apenas lo abonás te habilitamos la descarga acá mismo.';
+      t2.textContent = T('saldo', miles(d.debe));
       av.appendChild(t1); av.appendChild(t2);
       cl.appendChild(av);
       var wd = document.createElement('a');
       wd.className = 'wa'; wd.href = WA; wd.target = '_blank'; wd.rel = 'noopener';
-      wd.textContent = 'Escribinos para abonarlo';
+      wd.textContent = T('abonar');
       cl.appendChild(wd);
       pintarExpediente(d.exp);
       pintarHistorial(d.otros);
-      $('rAct').textContent = d.act ? ('\u00daltima actualización: ' + fechaLinda(d.act)) : '';
+      $('rAct').textContent = d.act ? (T('ultAct') + fechaLinda(d.act)) : '';
       elRes.className = 'show';
       return;
     }
@@ -425,8 +595,8 @@
       a.target = '_blank';
       a.rel = 'noopener';
       a.textContent = (d.estado === 'listo')
-        ? 'Ver / descargar el informe'
-        : 'Ver estado en el Registro';
+        ? T('verInf')
+        : T('verReg');
       cl.appendChild(a);
     } else if (d.estado === 'listo' && !d.carpeta){
       // Sin link del Registro y sin carpeta no hay de dónde bajarlo:
@@ -435,12 +605,12 @@
       // contradecía con lo que el cliente veía tres centímetros más abajo.
       var w = document.createElement('a');
       w.className = 'wa'; w.href = WA; w.target = '_blank'; w.rel = 'noopener';
-      w.textContent = 'Tu informe está listo — escribinos para que te lo pasemos';
+      w.textContent = T('infListo');
       cl.appendChild(w);
     } else if (d.estado === 'observado'){
       var w2 = document.createElement('a');
       w2.className = 'wa'; w2.href = WA; w2.target = '_blank'; w2.rel = 'noopener';
-      w2.textContent = 'Consultar por WhatsApp';
+      w2.textContent = T('consWA');
       cl.appendChild(w2);
     }
 
@@ -454,7 +624,7 @@
       cp.href = d.carpeta;
       cp.target = '_blank';
       cp.rel = 'noopener';
-      cp.textContent = 'Abrir tu carpeta con los archivos';
+      cp.textContent = T('carpeta');
       cl.appendChild(cp);
     }
 
@@ -463,7 +633,7 @@
     pintarExpediente(d.exp);
     pintarHistorial(d.otros);
 
-    $('rAct').textContent = d.act ? ('Última actualización: ' + fechaLinda(d.act)) : '';
+    $('rAct').textContent = d.act ? (T('ultAct') + fechaLinda(d.act)) : '';
     elRes.className = 'show';
   }
 
@@ -480,7 +650,7 @@
   function copiar(txt, boton){
     var listo = function(){
       var antes = boton.textContent;
-      boton.textContent = 'Copiado';
+      boton.textContent = T('copiado');
       setTimeout(function(){ boton.textContent = antes; }, 1400);
     };
     if (navigator.clipboard && navigator.clipboard.writeText){
@@ -498,7 +668,7 @@
     var c = document.createElement('code');
     c.textContent = valor;
     var b = document.createElement('button');
-    b.className = 'cp'; b.type = 'button'; b.textContent = 'Copiar';
+    b.className = 'cp'; b.type = 'button'; b.textContent = T('copiar');
     b.onclick = function(){ copiar(valor, b); };
     d.appendChild(c); d.appendChild(b);
     var li = document.createElement('li');
@@ -513,7 +683,7 @@
     cont.style.display = '';
 
     var h2 = document.createElement('h2');
-    h2.textContent = 'Seguilo también en el sistema de la Provincia';
+    h2.textContent = T('expTit');
     cont.appendChild(h2);
 
     var cuerpo = document.createElement('div');
@@ -526,23 +696,23 @@
 
     var intro = document.createElement('p');
     intro.className = 'intro';
-    intro.textContent = 'Tu trámite ya está ingresado y tiene número de expediente. Podés consultarlo vos mismo en el sistema oficial, completando estos datos:';
+    intro.textContent = T('expIntro');
     cuerpo.appendChild(intro);
 
     if (ex.num){
       var ol = document.createElement('ol');
       var li1 = document.createElement('li');
-      li1.innerHTML = 'Tildá la opción <b>«Mi número de expediente empieza con EX»</b>.';
+      li1.innerHTML = T('expTilde');
       ol.appendChild(li1);
-      ol.appendChild(campo('Año de caratulación:', ex.anio));
-      ol.appendChild(campo('Número de expediente:', ex.num));
-      ol.appendChild(campo('Repartición:', ex.rep));
+      ol.appendChild(campo(T('expAnio'), ex.anio));
+      ol.appendChild(campo(T('expNum'), ex.num));
+      ol.appendChild(campo(T('expRep'), ex.rep));
       cuerpo.appendChild(ol);
     } else {
       // Sin los campos partidos, al menos el número entero y el camino.
       var p2 = document.createElement('p');
       p2.className = 'intro';
-      p2.textContent = 'Completá el formulario con los datos de tu expediente. Tildá la opción «Mi número de expediente empieza con EX».';
+      p2.textContent = T('expSinCampos');
       cuerpo.appendChild(p2);
     }
 
@@ -550,7 +720,7 @@
     a.className = 'ir';
     a.href = ex.url || 'https://sistemas.gba.gov.ar/consulta/expedientes/busqueda1.php';
     a.target = '_blank'; a.rel = 'noopener';
-    a.textContent = 'Ir a la consulta de expedientes';
+    a.textContent = T('expIr');
     cuerpo.appendChild(a);
 
     cont.appendChild(cuerpo);
@@ -612,11 +782,10 @@
 
   function dibujarArchivos(cont, lista){
     var h2 = document.createElement('h2');
-    h2.textContent = 'Tus archivos';
+    h2.textContent = T('archTit');
     var cap = document.createElement('p');
     cap.className = 'cap';
-    cap.textContent = 'Todo lo de tus tr\u00e1mites, en un solo lugar. '
-      + 'Los guardamos ac\u00e1 para que no tengas que buscarlos en el chat.';
+    cap.textContent = T('archCap');
     cont.appendChild(h2); cont.appendChild(cap);
 
     // Lo mas nuevo se marca, pero solo si de verdad es de los ultimos dias:
@@ -638,13 +807,13 @@
       izq.style.flex = '1';
       var nom = document.createElement('div');
       nom.className = 'fnom';
-      nom.textContent = a.nombre || 'Archivo';
+      nom.textContent = a.nombre || T('archivo');
       if (i === 0 && a.fecha){
         var dias = (hoy - new Date(a.fecha + 'T00:00:00')) / 86400000;
         if (dias >= 0 && dias <= 14){
           var nue = document.createElement('span');
           nue.className = 'fnue';
-          nue.textContent = 'Nuevo';
+          nue.textContent = T('nuevo');
           nom.appendChild(nue);
         }
       }
@@ -665,14 +834,14 @@
         ver.href = 'https://drive.google.com/file/d/' + a.id + '/view';
         ver.target = '_blank';
         ver.rel = 'noopener';
-        ver.textContent = 'Ver';
+        ver.textContent = T('ver');
         acc.appendChild(ver);
       }
       var baj = document.createElement('a');
       baj.className = 'fbaj';
       baj.href = a.url;
       baj.rel = 'noopener';
-      baj.textContent = 'Descargar';
+      baj.textContent = T('descargar');
       acc.appendChild(baj);
 
       fil.appendChild(chk); fil.appendChild(izq); fil.appendChild(acc);
@@ -693,12 +862,12 @@
 
     var tit = document.createElement('div');
     tit.className = 'etit';
-    tit.textContent = '\u00bfPrefer\u00eds que te los mandemos por mail?';
+    tit.textContent = T('mailTit');
     caja.appendChild(tit);
 
     var sub = document.createElement('div');
     sub.className = 'esub';
-    sub.textContent = 'Se env\u00edan los archivos que seleccion\u00e1s arriba.';
+    sub.textContent = T('mailSub');
     caja.appendChild(sub);
 
     var fila = document.createElement('div');
@@ -706,12 +875,12 @@
     var inp = document.createElement('input');
     inp.type = 'email';
     inp.className = 'email';
-    inp.placeholder = 'tunombre@mail.com';
+    inp.placeholder = T('mailPh');
     inp.autocomplete = 'email';
     var bot = document.createElement('button');
     bot.type = 'button';
     bot.className = 'ebtn';
-    bot.textContent = 'Envi\u00e1rmelos';
+    bot.textContent = T('mailBtn');
     fila.appendChild(inp); fila.appendChild(bot);
     caja.appendChild(fila);
 
@@ -724,7 +893,7 @@
       var mail = String(inp.value || '').trim();
       if (!/^[^@\s]+@[^@\s.]+\.[^@\s]{2,}$/.test(mail)){
         res.className = 'eres mal';
-        res.textContent = 'Revis\u00e1 el mail, parece que falta algo.';
+        res.textContent = T('mailMal');
         inp.focus();
         return;
       }
@@ -733,13 +902,13 @@
       for (var i = 0; i < cks.length; i++) if (cks[i].checked && cks[i].value) ids.push(cks[i].value);
       if (!ids.length){
         res.className = 'eres mal';
-        res.textContent = 'Marc\u00e1 al menos un archivo.';
+        res.textContent = T('mailNada');
         return;
       }
 
       bot.disabled = true;
       var antes = bot.textContent;
-      bot.textContent = 'Enviando\u2026';
+      bot.textContent = T('enviando');
       res.className = 'eres';
       res.textContent = '';
 
@@ -756,18 +925,18 @@
         if (r && r.ok){
           res.className = 'eres bien';
           res.textContent = r.adjuntos
-            ? ('\u2713 Listo, te lo mandamos a ' + mail + '. Si no lo ves, mir\u00e1 en spam.')
-            : ('\u2713 Listo, te lo mandamos a ' + mail + '. Como pesaban bastante, el mail lleva los enlaces de descarga.');
+            ? T('mailOk', mail)
+            : T('mailOkLinks', mail);
           bot.disabled = true;
         } else {
           res.className = 'eres mal';
-          res.textContent = (r && r.error) ? r.error : 'No se pudo enviar. Escribinos por WhatsApp.';
+          res.textContent = (r && r.error) ? r.error : T('mailErr');
         }
       };
       tag.onerror = function(){
         limpiar();
         res.className = 'eres mal';
-        res.textContent = 'No se pudo enviar. Escribinos por WhatsApp.';
+        res.textContent = T('mailErr');
       };
       setTimeout(function(){ if (!listo){ tag.onerror(); } }, 60000);
       tag.src = DRV_API + (DRV_API.indexOf('?') >= 0 ? '&' : '?')
@@ -795,16 +964,16 @@
     caja.className = 'resena';
     var t = document.createElement('div');
     t.className = 'rtit';
-    t.textContent = '¿Cómo te fue con nosotros?';
+    t.textContent = T('resTit');
     var p = document.createElement('div');
     p.className = 'rtxt';
-    p.textContent = 'Si te sirvió, contáselo a alguien más. Nos ayuda mucho y te lleva un minuto.';
+    p.textContent = T('resTxt');
     var a = document.createElement('a');
     a.className = 'rbtn';
     a.href = REVIEW_URL;
     a.target = '_blank';
     a.rel = 'noopener';
-    a.textContent = '⭐ Dejar mi opinión en Google';
+    a.textContent = T('resBtn');
     caja.appendChild(t); caja.appendChild(p); caja.appendChild(a);
     cont.appendChild(caja);
   }
@@ -814,12 +983,12 @@
     cont.innerHTML = '';
     if (!otros || !otros.length) return;
     var h2 = document.createElement('h2');
-    h2.textContent = 'Tus otros trámites';
+    h2.textContent = T('otrosTit');
     var cap = document.createElement('p');
     cap.className = 'cap';
     cap.textContent = otros.length === 1
-      ? 'Tenés otro trámite con nosotros.'
-      : ('Tenés ' + otros.length + ' trámites más con nosotros.');
+      ? T('otroUno')
+      : T('otrosN', otros.length);
     cont.appendChild(h2); cont.appendChild(cap);
     otros.forEach(function(o){
       var d = document.createElement('div');
@@ -828,10 +997,10 @@
       l1.className = 'l1';
       var t = document.createElement('span');
       t.className = 't';
-      t.textContent = o.tipo || 'Trámite registral';
+      t.textContent = TD(o.tipo) || T('tramite');
       var m = document.createElement('span');
       m.className = 'm';
-      m.textContent = 'N° ' + (o.oblea || '') + (o.fecha ? ' · ' + fechaLinda(o.fecha) : '');
+      m.textContent = T('nro') + (o.oblea || '') + (o.fecha ? ' · ' + fechaLinda(o.fecha) : '');
       l1.appendChild(t); l1.appendChild(m);
       d.appendChild(l1);
       var pl = PILL[o.estado] || PILL.proceso;
@@ -839,11 +1008,11 @@
       s.className = 's';
       var chip = document.createElement('span');
       chip.className = 'pill ' + pl[0];
-      chip.textContent = pl[1];
+      chip.textContent = T(pl[1]);
       s.appendChild(chip);
       if (o.texto){
         var tx = document.createElement('span');
-        tx.textContent = '  ' + o.texto;
+        tx.textContent = '  ' + TD(o.texto);
         s.appendChild(tx);
       }
       d.appendChild(s);
@@ -851,7 +1020,7 @@
         var a = document.createElement('a');
         a.className = 'mini';
         a.href = o.link; a.target = '_blank'; a.rel = 'noopener';
-        a.textContent = (o.estado === 'listo') ? 'Ver / descargar el informe →' : 'Ver estado en el Registro →';
+        a.textContent = (o.estado === 'listo') ? T('verInfMini') : T('verRegMini');
         d.appendChild(a);
       }
       cont.appendChild(d);
@@ -869,20 +1038,20 @@
     ev.preventDefault();
     limpiar();
     var ob = $('oblea').value, ap = $('ape').value;
-    if (!obleaKey(ob)){ error('Revisá el número de seguimiento: son solo números, por ejemplo <b>19440205</b>.'); return; }
-    if (!norm(ap)){ error('Escribí el apellido del titular de la solicitud.'); return; }
+    if (!obleaKey(ob)){ error(T('errNro')); return; }
+    if (!norm(ap)){ error(T('errApe')); return; }
     var ks = claves(ob, ap);
-    elBtn.disabled = true; elBtn.textContent = 'Buscando…';
+    elBtn.disabled = true; elBtn.textContent = T('buscando');
 
     (function siguiente(i){
       if (i >= ks.length){
-        elBtn.disabled = false; elBtn.textContent = 'Consultar';
-        error('No encontramos un trámite con esos datos.<br><br>Verificá que el <b>número</b> esté completo (son todos los dígitos de la oblea, incluido el último, el que va después de la barra) y que el <b>nombre</b> sea el del titular de la solicitud. Probá también con el nombre y el apellido completos. Si sigue sin aparecer, <a href="' + WA + '" target="_blank" rel="noopener">escribinos por WhatsApp</a> y lo vemos.');
+        elBtn.disabled = false; elBtn.textContent = T('consultar');
+        error(T('noEsta', WA));
         return;
       }
       buscarClave(ks[i]).then(function(d){
         if (d && typeof d === 'object'){
-          elBtn.disabled = false; elBtn.textContent = 'Consultar';
+          elBtn.disabled = false; elBtn.textContent = T('consultar');
           pintar(d);
           elRes.scrollIntoView({ behavior:'smooth', block:'nearest' });
         } else {
@@ -893,6 +1062,35 @@
   });
 
   var wf = $('waFoot'); if (wf) wf.href = WA;
+
+  // Pone la página en el idioma elegido: los textos fijos, el <html lang>
+  // (para lectores de pantalla y el traductor del navegador, que así no
+  // ofrece traducir lo que ya está traducido) y, si había un trámite a la
+  // vista, lo vuelve a dibujar.
+  function aplicarIdioma(l){
+    LANG = IDIOMAS.indexOf(l) >= 0 ? l : 'es';
+    try { localStorage.setItem('glp_idioma', LANG); } catch(e){}
+    document.documentElement.lang = LANG;
+    document.title = T('titulo') + ' · ' + document.title.split(' · ').slice(1).join(' · ');
+    $('iTit').textContent = T('titulo');
+    $('iSub').textContent = T('sub');
+    $('iLOb').innerHTML = T('lOblea');
+    $('iLApe').innerHTML = T('lApe');
+    $('iDudas').textContent = T('dudas');
+    if (wf) wf.textContent = T('escribinos');
+    var sv = $('iServicio'); if (sv) sv.textContent = T('servicio');
+    var rb = $('rubro'); if (rb && !_ultimo) rb.textContent = TD('Trámites registrales');
+    if (!elBtn.disabled) elBtn.textContent = T('consultar');
+    var bs = document.querySelectorAll('.lang button');
+    for (var i = 0; i < bs.length; i++) bs[i].setAttribute('aria-pressed', bs[i].getAttribute('data-lang') === LANG ? 'true' : 'false');
+    if (elErr.className.indexOf('show') >= 0) limpiar();
+    if (_ultimo) pintar(_ultimo);
+  }
+  (function(){
+    var bs = document.querySelectorAll('.lang button');
+    for (var i = 0; i < bs.length; i++) bs[i].addEventListener('click', function(){ aplicarIdioma(this.getAttribute('data-lang')); });
+  })();
+  aplicarIdioma(idiomaInicial());
 
   // El link que le mandamos por WhatsApp ya trae los dos datos puestos y se
   // consulta solo: el cliente no tipea nada.
