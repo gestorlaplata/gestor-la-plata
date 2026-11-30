@@ -118,8 +118,54 @@
       return ib.apply(this, arguments);
     };
   }
+  // Las marcas no se traducen: Google convierte «Gestor La Plata» en
+  // «La Plata Manager» o «Gerente do La Plata». Se marcan con translate="no"
+  // antes de que llegue el traductor, y otra vez cada vez que React dibuja
+  // algo nuevo (al pasar de una página a otra de la web).
+  var MARCAS = /(gestor\s+la\s+plata|tr[aá]mites\s+registrales\s+pba|habilitaciones\s+la\s+plata)/i;
+  function marcarNoTraducir(el) {
+    el.setAttribute('translate', 'no');
+    if ((' ' + el.className + ' ').indexOf(' notranslate ') < 0) el.className = (el.className ? el.className + ' ' : '') + 'notranslate';
+  }
+  function protegerMarcas(raiz) {
+    raiz = raiz || document.body;
+    // 1. Elementos que son la marca entera, aunque venga partida en dos
+    //    (el logo: «GESTOR» + <span>LA PLATA</span>).
+    var els = raiz.querySelectorAll('a,span,b,strong,div,p,h1,h2,h3,h4,li,button');
+    for (var i = 0; i < els.length; i++) {
+      var t = (els[i].textContent || '').replace(/\s+/g, ' ').trim();
+      if (t.length <= 40 && MARCAS.test(t) && t.replace(MARCAS, '').replace(/[\s·|\-–—.,]/g, '').length <= 3) marcarNoTraducir(els[i]);
+    }
+    // 2. La marca dentro de una frase: se envuelve sólo esas palabras.
+    var w = document.createTreeWalker(raiz, NodeFilter.SHOW_TEXT, null, false), nodos = [], n;
+    while ((n = w.nextNode())) {
+      if (MARCAS.test(n.nodeValue) && n.parentNode && !(n.parentNode.closest && n.parentNode.closest('.notranslate,script,style,[translate="no"]'))) nodos.push(n);
+    }
+    nodos.forEach(function (tn) {
+      var partes = tn.nodeValue.split(new RegExp(MARCAS.source, 'gi'));
+      if (partes.length < 2) return;
+      var frag = document.createDocumentFragment();
+      partes.forEach(function (pz) {
+        if (!pz) return;
+        if (MARCAS.test(pz)) { var sp = document.createElement('span'); sp.textContent = pz; marcarNoTraducir(sp); frag.appendChild(sp); }
+        else frag.appendChild(document.createTextNode(pz));
+      });
+      tn.parentNode.replaceChild(frag, tn);
+    });
+  }
+  function vigilarMarcas() {
+    var pendiente = false;
+    new MutationObserver(function () {
+      if (pendiente) return;
+      pendiente = true;
+      setTimeout(function () { pendiente = false; protegerMarcas(); }, 60);
+    }).observe(document.body, { childList: true, subtree: true });
+  }
+
   function cargarTraductor() {
     arreglarReact();
+    protegerMarcas();
+    vigilarMarcas();
     document.documentElement.setAttribute('lang', actual);
     var donde = document.createElement('div');
     donde.id = 'glpTraductor';
@@ -170,7 +216,13 @@
     document.addEventListener('click', function () { setTimeout(acomodar, 350); }, true);
     // El aviso de cookies aparece un rato después de cargar
     var n = 0, reloj = setInterval(function () { acomodar(); if (++n > 20) clearInterval(reloj); }, 500);
-    if (actual !== 'es') cargarTraductor();
+    // El traductor entra cuando React ya terminó de armar la página: si
+    // cambia textos antes, React (que «hidrata» el HTML del prerender) no
+    // reconoce lo que ve y vuelve a dibujar todo de cero.
+    if (actual !== 'es') {
+      var ir = function () { setTimeout(cargarTraductor, 600); };
+      if (document.readyState === 'complete') ir(); else window.addEventListener('load', ir);
+    }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', arrancar);
   else arrancar();
