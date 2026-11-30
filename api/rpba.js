@@ -265,6 +265,13 @@ async function consultar(url) {
     const entrada = sacar(filas, 'Número de Entrada') || sacar(filas, 'Oblea');
     const fecha = sacar(filas, 'Fecha') || sacar(filas, 'Fecha Alta');
     const tipoActo = sacar(filas, 'Tipo de Acto') || sacar(filas, 'Tipo Trámite');
+    // ARBA (Catastro y trámites SIC): de qué inmueble es y cuándo entró.
+    // La app los usa para completar sola lo que falte en el trámite. En la
+    // consulta SIC los encabezados son «F. Alta trámite», «Pdo» y «Pda»; en
+    // la de obleas, «Fecha Alta», «Pdo» y «Partida».
+    const fechaAlta = esArba ? (sacar(filas, 'F. Alta trámite') || sacar(filas, 'Fecha Alta')) : '';
+    const partido = esArba ? sacar(filas, 'Pdo') : '';
+    const partida = esArba ? (sacar(filas, 'Pda') || sacar(filas, 'Partida')) : '';
     // El Registro sí distingue cómo salió, y lo escribe en el mismo campo:
     //   "CON SALIDA: 18/11/2026"      -> salió el informe
     //   "CON DEVOLUCION: 18/11/2026"  -> lo devolvieron
@@ -283,6 +290,9 @@ async function consultar(url) {
       entrada,                               // el número de entrada: sirve para verificar
       fecha,
       tipoActo,
+      fechaAlta,
+      partido,
+      partida,
       detalle: oficial
         ? ((esArba ? 'ARBA dice: ' : 'El Registro dice: ') + oficial)
         : (esArba ? 'ARBA contestó pero no encontré el estado.' : 'Sigue en el Registro.'),
