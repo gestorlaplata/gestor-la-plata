@@ -2,23 +2,71 @@
   "meta": {
     "negocio": "Gestor La Plata",
     "matricula": "10001 PBA",
-    "total": 494,
+    "total": 500,
     "promedio": 4.98,
     "distribucion": {
       "1": 2,
       "2": 0,
       "3": 0,
       "4": 1,
-      "5": 491
+      "5": 497
     },
-    "conTexto": 447,
-    "respondidas": 489,
+    "conTexto": 452,
+    "respondidas": 495,
     "desde": "2022-02-02",
     "hasta": "2026-12-01",
     "fuente": "Google Business Profile vía Google Takeout",
     "exportado": "2026-12-01"
   },
   "resenas": [
+    {
+      "fecha": "2026-12-01",
+      "cliente": "Elsa Scarinci",
+      "estrellas": 5,
+      "texto": "La atención es esmerada y ágil. Volveré a contar con ellos en futuras gestiones en provincia de Baires. Servicios El servicio no está en la lista",
+      "respuesta": "update Muchísimas gracias, Elsa por tus comentarios y puntuación! Ha sido un gusto haberte ayudado! estamos en contacto!",
+      "fechaRespuesta": "2026-12-01"
+    },
+    {
+      "fecha": "2026-12-01",
+      "cliente": "Bruno",
+      "estrellas": 5,
+      "texto": "El trámite salió bárbaro y súper rápido",
+      "respuesta": "update Muchas gracias , Bruno! Estamos en contacto!",
+      "fechaRespuesta": "2026-12-01"
+    },
+    {
+      "fecha": "2026-12-01",
+      "cliente": "Roberto Braig",
+      "estrellas": 5,
+      "texto": "Pedi un tramite y el resultado me llego antes de lo previsto economico y rapido muy recomendable Servicios El servicio no está en la lista",
+      "respuesta": "update Muchas gracias Roberto por tus comentarios y estrellas! Estamos a disposición para lo que necesites. Saludos!",
+      "fechaRespuesta": "2026-12-01"
+    },
+    {
+      "fecha": "2026-12-01",
+      "cliente": "María gabriela Romero",
+      "estrellas": 5,
+      "texto": "",
+      "respuesta": "update Muchas gracias, María!",
+      "fechaRespuesta": "2026-12-01"
+    },
+    {
+      "fecha": "2026-12-01",
+      "cliente": "Jesica Arislur",
+      "estrellas": 5,
+      "texto": "Excelente. Rápida gestión y segura. Me llegó antes de los 7 días.",
+      "respuesta": "update Muschas gracias, Jesica! Un placer haberte ayudado!! Saludos!!",
+      "fechaRespuesta": "2026-12-01"
+    },
+    {
+      "fecha": "2026-12-01",
+      "cliente": "Lucia Bentivoglio",
+      "estrellas": 5,
+      "texto": "Son excelentes. Hablé con Santiago y me ayudó un montón. Me resolvió un tema muy rápido. Los recomiendo al 100% Gracias 😊",
+      "respuesta": "update Muchas gracias, Lucía! Un gusto haberte ayudado. Estamos en contacto para futuras gestiones! Saludos!!",
+      "fechaRespuesta": "2026-12-01"
+    },
     {
       "fecha": "2026-12-01",
       "cliente": "Martin Pisacreta",
