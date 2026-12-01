@@ -2,23 +2,31 @@
   "meta": {
     "negocio": "Gestor La Plata",
     "matricula": "10001 PBA",
-    "total": 493,
+    "total": 494,
     "promedio": 4.98,
     "distribucion": {
       "1": 2,
       "2": 0,
       "3": 0,
       "4": 1,
-      "5": 490
+      "5": 491
     },
-    "conTexto": 446,
-    "respondidas": 488,
+    "conTexto": 447,
+    "respondidas": 489,
     "desde": "2022-02-02",
-    "hasta": "2026-11-28",
+    "hasta": "2026-12-01",
     "fuente": "Google Business Profile vía Google Takeout",
-    "exportado": "2026-11-30"
+    "exportado": "2026-12-01"
   },
   "resenas": [
+    {
+      "fecha": "2026-12-01",
+      "cliente": "Martin Pisacreta",
+      "estrellas": 5,
+      "texto": "Excelente servicio. Me gestionaron los índices de titulares de forma rápida y sin vueltas, con muy buena atención por WhatsApp. ¡Súper recomendable!",
+      "respuesta": "update Martín, muchas gracias por tus comentarios y calificación! Un gusto haberte ayudado! Para cualquier trámite futuro estamos en contacto! saludos!",
+      "fechaRespuesta": "2026-12-01"
+    },
     {
       "fecha": "2026-11-28",
       "cliente": "Daniel Sosa",
