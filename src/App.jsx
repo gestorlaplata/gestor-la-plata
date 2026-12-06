@@ -712,16 +712,26 @@ function HomePage({ nav }) {
         solo quiere saber cómo viene lo suyo: si no encuentra dónde mirarlo,
         escribe por WhatsApp. Vive en una página aparte, por eso va como <a>
         normal y no por nav(). */}
-    <section style={{ background: "#fff", padding: "22px 24px", borderBottom: "1px solid #E9ECEF" }}>
-      <div style={{ maxWidth: 1140, margin: "0 auto", display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: 16 }}>
-        <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
-          <span style={{ width: 44, height: 44, borderRadius: 11, background: "rgba(29,53,87,0.07)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}><Search size={21} color="#1D3557" aria-hidden="true" /></span>
-          <div>
-            <h2 style={{ fontFamily: "'Poppins',sans-serif", fontWeight: 600, fontSize: 17, color: "#1D3557", margin: "0 0 2px" }}>¿Ya tenés un trámite con nosotros?</h2>
-            <p style={{ fontFamily: "'Inter',sans-serif", fontSize: 14, color: "#3B6B8A", margin: 0 }}>Mirá en qué paso está con tu apellido y tu número de oblea.</p>
+    <section style={{ background: "#fff", padding: "40px 24px", borderBottom: "1px solid #E9ECEF" }}>
+      <div style={{ maxWidth: 1140, margin: "0 auto" }}>
+        <h2 style={{ fontFamily: "'Poppins',sans-serif", fontWeight: 700, fontSize: "clamp(20px,3vw,26px)", color: "#1D3557", margin: "0 0 6px", textAlign: "center" }}>Tu trámite, desde el celular</h2>
+        <p style={{ fontFamily: "'Inter',sans-serif", fontSize: 14.5, color: "#3B6B8A", margin: "0 auto 24px", textAlign: "center", maxWidth: 640 }}>Sin ir a ninguna oficina y sin tener que preguntarnos cómo va.</p>
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: 18 }}>
+          {/* Seguimiento online: link privado por cliente (vive en /seguimiento) */}
+          <div style={{ border: "1px solid #E9ECEF", borderTop: "4px solid #3B6B8A", borderRadius: 14, padding: 24, display: "flex", flexDirection: "column", gap: 10 }}>
+            <span style={{ width: 44, height: 44, borderRadius: 11, background: "rgba(29,53,87,0.07)", display: "flex", alignItems: "center", justifyContent: "center" }}><Search size={21} color="#1D3557" aria-hidden="true" /></span>
+            <h3 style={{ fontFamily: "'Poppins',sans-serif", fontWeight: 700, fontSize: 18, color: "#1D3557", margin: 0 }}>Seguimiento online en tiempo real</h3>
+            <p style={{ fontFamily: "'Inter',sans-serif", fontSize: 14, color: "#3B6B8A", lineHeight: 1.6, margin: 0 }}>Cuando nos encargás el trámite te damos un link privado: ves cada paso (solicitud recibida, ingresada en el Registro, informe emitido, informe disponible) y descargás el informe ahí mismo. Todos tus trámites quedan guardados en tu carpeta personal.</p>
+            <a href="/seguimiento" target="_blank" rel="noopener noreferrer" style={{ marginTop: "auto", alignSelf: "flex-start", display: "inline-flex", alignItems: "center", gap: 8, fontFamily: "'Poppins',sans-serif", fontWeight: 700, fontSize: 13, letterSpacing: "1px", textTransform: "uppercase", textDecoration: "none", borderRadius: 8, padding: "10px 18px", color: "#1D3557", border: "2px solid #1D3557" }}>Seguí tu trámite <ArrowRight size={14} aria-hidden="true" /></a>
+          </div>
+          {/* Escaneo desde el celu: app.gestorlaplata.com/fotos arma un PDF y lo manda por WhatsApp */}
+          <div style={{ border: "1px solid #E9ECEF", borderTop: "4px solid #F4A261", borderRadius: 14, padding: 24, display: "flex", flexDirection: "column", gap: 10 }}>
+            <span style={{ width: 44, height: 44, borderRadius: 11, background: "rgba(244,162,97,0.12)", display: "flex", alignItems: "center", justifyContent: "center" }}><Smartphone size={21} color="#E07A2E" aria-hidden="true" /></span>
+            <h3 style={{ fontFamily: "'Poppins',sans-serif", fontWeight: 700, fontSize: 18, color: "#1D3557", margin: 0 }}>Escaneá tu documentación desde el celu</h3>
+            <p style={{ fontFamily: "'Inter',sans-serif", fontSize: 14, color: "#3B6B8A", lineHeight: 1.6, margin: 0 }}>Abrís el link, sacás las fotos y se escanean solas: nos llegan en un solo PDF por WhatsApp. Gratis, sin instalar nada y sin registrarte.</p>
+            <a href="https://app.gestorlaplata.com/fotos" target="_blank" rel="noopener noreferrer" style={{ marginTop: "auto", alignSelf: "flex-start", display: "inline-flex", alignItems: "center", gap: 8, fontFamily: "'Poppins',sans-serif", fontWeight: 700, fontSize: 13, letterSpacing: "1px", textTransform: "uppercase", textDecoration: "none", borderRadius: 8, padding: "10px 18px", color: "#fff", background: "#F4A261", border: "2px solid #F4A261" }}>Escanear ahora <ArrowRight size={14} aria-hidden="true" /></a>
           </div>
         </div>
-        <a href="/seguimiento" target="_blank" rel="noopener noreferrer" style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", gap: 8, fontFamily: "'Poppins',sans-serif", fontWeight: 700, fontSize: 13, letterSpacing: "1px", textTransform: "uppercase", textDecoration: "none", borderRadius: 8, padding: "10px 18px", background: "transparent", color: "#1D3557", border: "2px solid #1D3557", transition: "all 0.25s", flexShrink: 0 }}>Seguí tu trámite <ArrowRight size={14} aria-hidden="true" /></a>
       </div>
     </section>
     <section id="srv" style={{ padding: "80px 40px", background: "#F1F3F5" }}><div style={{ maxWidth: 1140, margin: "0 auto" }}><ST num="01" badge="Servicios" title={<>Encontrá la solución <span style={{ color: "#F4A261" }}>para tu trámite</span></>} />
