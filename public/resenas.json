@@ -2,23 +2,87 @@
   "meta": {
     "negocio": "Gestor La Plata",
     "matricula": "10001 PBA",
-    "total": 500,
+    "total": 508,
     "promedio": 4.98,
     "distribucion": {
       "1": 2,
       "2": 0,
       "3": 0,
       "4": 1,
-      "5": 497
+      "5": 505
     },
-    "conTexto": 452,
-    "respondidas": 495,
+    "conTexto": 459,
+    "respondidas": 503,
     "desde": "2022-02-02",
-    "hasta": "2026-12-01",
+    "hasta": "2026-12-05",
     "fuente": "Google Business Profile vía Google Takeout",
-    "exportado": "2026-12-01"
+    "exportado": "2026-12-07"
   },
   "resenas": [
+    {
+      "fecha": "2026-12-05",
+      "cliente": "Carla Escoffano",
+      "estrellas": 5,
+      "texto": "Excelente servicio",
+      "respuesta": "update Muchas gracias Carla!",
+      "fechaRespuesta": "2026-12-07"
+    },
+    {
+      "fecha": "2026-12-04",
+      "cliente": "Franco DJ Martínez",
+      "estrellas": 5,
+      "texto": "Super confiable y muy recomendable, excelente servicio y puntualidad con los trabajos. Servicios Planificación financiera",
+      "respuesta": "update Muchas gracias Franco por tus comentarios y estrellas! estamos en contacto!",
+      "fechaRespuesta": "2026-12-07"
+    },
+    {
+      "fecha": "2026-12-04",
+      "cliente": "Valentono Scofano",
+      "estrellas": 5,
+      "texto": "Excelente profesional despeja todo tipo de dudas, nos ah ayudado mucho super recomendable Servicios El servicio no está en la lista",
+      "respuesta": "update Muchas gracias!! Un placer haberlos ayudado!",
+      "fechaRespuesta": "2026-12-07"
+    },
+    {
+      "fecha": "2026-12-04",
+      "cliente": "Estanislao Corral",
+      "estrellas": 5,
+      "texto": "Excelente servicio, altamente recomendable, velocidad y eficiencia. Servicios El servicio no está en la lista",
+      "respuesta": "update Muchas gracias Estanislao por tus comentarios y puntaje! Un placer haberte ayudado. Saludos!",
+      "fechaRespuesta": "2026-12-07"
+    },
+    {
+      "fecha": "2026-12-03",
+      "cliente": "Francisco Giraudo",
+      "estrellas": 5,
+      "texto": "",
+      "respuesta": "update Muchas gracias, Francisco!",
+      "fechaRespuesta": "2026-12-07"
+    },
+    {
+      "fecha": "2026-12-03",
+      "cliente": "Marmili Ja",
+      "estrellas": 5,
+      "texto": "Super confiable!!",
+      "respuesta": "update Muchas gracias por tu comentario y puntaje!! saludos!",
+      "fechaRespuesta": "2026-12-07"
+    },
+    {
+      "fecha": "2026-12-03",
+      "cliente": "martin marcon",
+      "estrellas": 5,
+      "texto": "Muy buena atención, confiable",
+      "respuesta": "update Muchas gracias martín por haber confiado en nosotros. Estamos en contacto para cualquier tramite futuro. Saludos!",
+      "fechaRespuesta": "2026-12-07"
+    },
+    {
+      "fecha": "2026-12-01",
+      "cliente": "Leo Barletta",
+      "estrellas": 5,
+      "texto": "Experiencia y buena onda. Gratitud al Sr. Ippolito. Servicios El servicio no está en la lista",
+      "respuesta": "update Muchas gracias, Leo!!",
+      "fechaRespuesta": "2026-12-07"
+    },
     {
       "fecha": "2026-12-01",
       "cliente": "Elsa Scarinci",
