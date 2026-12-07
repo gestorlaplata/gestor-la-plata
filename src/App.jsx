@@ -1148,7 +1148,7 @@ export default function App() {
 
     // Favicon
     if (!document.querySelector('link[rel="icon"]')) {
-      const fav = document.createElement("link"); fav.rel = "icon"; fav.type = "image/png"; fav.href = "/favicon-glp.png"; document.head.appendChild(fav);
+      const fav = document.createElement("link"); fav.rel = "icon"; fav.type = "image/png"; fav.href = "/favicon-glp.png?v=2"; document.head.appendChild(fav);
     }
   }, [r, cs, csub, cl]);
 
