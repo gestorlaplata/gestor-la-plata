@@ -1,5 +1,5 @@
 SEGUIMIENTO PUBLICO - Gestor La Plata
-Generado: 2026-12-07
+Generado: 2026-12-08
 
 COMO SE SUBE (GitHub)
 1. En tu repositorio, borra la carpeta "seguimiento" que haya.
