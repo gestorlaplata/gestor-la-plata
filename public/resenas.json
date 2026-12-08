@@ -2,23 +2,39 @@
   "meta": {
     "negocio": "Gestor La Plata",
     "matricula": "10001 PBA",
-    "total": 508,
+    "total": 510,
     "promedio": 4.98,
     "distribucion": {
       "1": 2,
       "2": 0,
       "3": 0,
       "4": 1,
-      "5": 505
+      "5": 507
     },
-    "conTexto": 459,
-    "respondidas": 503,
+    "conTexto": 461,
+    "respondidas": 505,
     "desde": "2022-02-02",
-    "hasta": "2026-12-05",
+    "hasta": "2026-12-08",
     "fuente": "Google Business Profile vía Google Takeout",
-    "exportado": "2026-12-07"
+    "exportado": "2026-12-08"
   },
   "resenas": [
+    {
+      "fecha": "2026-12-07",
+      "cliente": "RICHARD Lopez soto",
+      "estrellas": 5,
+      "texto": "Muy bueno rapido y sencillo...",
+      "respuesta": "Muchas gracias Richard. Un gusto ayudarte! Saludos!",
+      "fechaRespuesta": "2026-12-08"
+    },
+    {
+      "fecha": "2026-12-08",
+      "cliente": "Teo Machello",
+      "estrellas": 5,
+      "texto": "La verdad le pongo 5 estrella porque la atención excelente . Y me ayudó un montón 😃",
+      "respuesta": "Muchas gracias por tu comentarios y puntaje! un gusto haberte ayudado! estamos en contacto!",
+      "fechaRespuesta": "2026-12-08"
+    },
     {
       "fecha": "2026-12-05",
       "cliente": "Carla Escoffano",
@@ -367,7 +383,7 @@
       "fecha": "2026-11-03",
       "cliente": "Karina Montaña",
       "estrellas": 5,
-      "texto": "El gestor Santiago Ippolito fue muy profesional y dispuesto a la resolución de mi solicitud; responde preguntas y trabaja de manera ágil.\nRecomiendo!",
+      "texto": "El gestor Santiago Ippolito fue muy profesional y dispuesto a la resolución de mi solicitud; responde preguntas y trabaja de manera ágil. Recomiendo!",
       "respuesta": "Muchas gracias por tomarte el tiempo de dejar una reseña y comentarios. Estamos a disposición para lo que necesites, Karina!",
       "fechaRespuesta": "2026-11-03"
     },
@@ -544,7 +560,7 @@
       "cliente": "Jose Hernandez",
       "estrellas": 5,
       "texto": "Unos genios te acompañan en todo,siempre estan ahi para ayudarte y con la mejor onda,mas que recomendadisimos! 10/10🙌🏻solucionan todo rapido",
-      "respuesta": "Muchas gracias!! Un placer ayudarte!\nestamos a disposición para lo que necesites en el futuro. Saludos!!",
+      "respuesta": "Muchas gracias!! Un placer ayudarte! estamos a disposición para lo que necesites en el futuro. Saludos!!",
       "fechaRespuesta": "2026-10-16"
     },
     {
@@ -552,7 +568,7 @@
       "cliente": "Martin Petus",
       "estrellas": 5,
       "texto": "Excelente gestion",
-      "respuesta": "Muhcas gracias Martín!!\nEstamos en contacto !",
+      "respuesta": "Muhcas gracias Martín!! Estamos en contacto !",
       "fechaRespuesta": "2026-10-16"
     },
     {
@@ -560,7 +576,7 @@
       "cliente": "Leo Di Cesare",
       "estrellas": 5,
       "texto": "Rápita y muy buena atención. Lo recomiendo.",
-      "respuesta": "Muchas gracias, Leo! Estamos en contacto para lo que necesites.\nSaludos!",
+      "respuesta": "Muchas gracias, Leo! Estamos en contacto para lo que necesites. Saludos!",
       "fechaRespuesta": "2026-10-16"
     },
     {
@@ -568,14 +584,14 @@
       "cliente": "atletismo martinez",
       "estrellas": 5,
       "texto": "Excelente servicio muy confiable",
-      "respuesta": "Muchas gracias, Fabi! Estamos en contacto para lo que necesites.\nSaludos!",
+      "respuesta": "Muchas gracias, Fabi! Estamos en contacto para lo que necesites. Saludos!",
       "fechaRespuesta": "2026-10-16"
     },
     {
       "fecha": "2026-10-15",
       "cliente": "Gustavo Bastia",
       "estrellas": 5,
-      "texto": "Excelente atención, eficiente.\nEn 24 hs consiguió los datos certeros que necesitaba.\nRecomiendo totalmente sus servicios.",
+      "texto": "Excelente atención, eficiente. En 24 hs consiguió los datos certeros que necesitaba. Recomiendo totalmente sus servicios.",
       "respuesta": "Muchas gracias Gustavo! Estoy a disposición para lo que necesites!",
       "fechaRespuesta": "2026-10-16"
     },
@@ -623,7 +639,7 @@
       "fecha": "2026-10-08",
       "cliente": "Celunort Arg",
       "estrellas": 5,
-      "texto": "Pedí dos informe de forma URGENTE y tuve una excelente atención y muy rápida su respuesta.  Gente seria y responsables Mucha Gracias",
+      "texto": "Pedí dos informe de forma URGENTE y tuve una excelente atención y muy rápida su respuesta. Gente seria y responsables Mucha Gracias",
       "respuesta": "Muchas gracias! Me alegra haber podido resolver los informes con la urgencia que necesitaban. A disposición para lo que precisen. Un saludo!",
       "fechaRespuesta": "2026-10-13"
     },
@@ -640,7 +656,7 @@
       "cliente": "Gabriel Cardozo",
       "estrellas": 5,
       "texto": "Buena Atención en todo momento",
-      "respuesta": "Muchas gracias, Gabriel!  A disposición para lo que necesites. Un saludo!",
+      "respuesta": "Muchas gracias, Gabriel! A disposición para lo que necesites. Un saludo!",
       "fechaRespuesta": "2026-10-13"
     },
     {
@@ -664,7 +680,7 @@
       "cliente": "victoria santos",
       "estrellas": 5,
       "texto": "La atención es muy buena, las explicaciones muy claras y los plazos bastante rápidos. Muy conformes con el asesoramiento que nos brindaron",
-      "respuesta": "Muchas gracias, Victoria! Me alegra mucho saber que quedaron conformes con el asesoramiento y resultado de la gestión!  A disposición para lo que necesiten. Un saludo!",
+      "respuesta": "Muchas gracias, Victoria! Me alegra mucho saber que quedaron conformes con el asesoramiento y resultado de la gestión! A disposición para lo que necesiten. Un saludo!",
       "fechaRespuesta": "2026-10-13"
     },
     {
@@ -727,7 +743,7 @@
       "fecha": "2026-09-29",
       "cliente": "Talia Anderson",
       "estrellas": 5,
-      "texto": "Excelente servicio. Desde Estados Unidos necesitaba la partida de nacimiento de mi madre de la Provincia de Buenos Aires para un trámite consular. Respondieron enseguida, me explicaron todo con claridad, pude pagar por Western Union y recibí la partida digital al día siguiente. Muy recomendable.\n\nFast, clear, and easy to work with from the U.S. Highly recommended for anyone abroad who needs documents from Buenos Aires Province.",
+      "texto": "Excelente servicio. Desde Estados Unidos necesitaba la partida de nacimiento de mi madre de la Provincia de Buenos Aires para un trámite consular. Respondieron enseguida, me explicaron todo con claridad, pude pagar por Western Union y recibí la partida digital al día siguiente. Muy recomendable. Fast, clear, and easy to work with from the U.S. Highly recommended for anyone abroad who needs documents from Buenos Aires Province.",
       "respuesta": "Muchas gracias, Talia! Qué bueno haber podido ayudarte desde tan lejos con la partida de tu mamá y que haya salido todo tan rápido. Un placer y a disposición para cualquier otro trámite que necesites por acá. Un saludo!",
       "fechaRespuesta": "2026-10-13"
     },
@@ -751,7 +767,7 @@
       "fecha": "2026-09-24",
       "cliente": "luciano marrone",
       "estrellas": 5,
-      "texto": "⭐⭐⭐⭐⭐\n\nExcelente experiencia. Le solicité varios informes y en todo momento me asesoró de manera clara y profesional, indicándome qué documentación era realmente necesaria y cuál no, lo que también me permitió evitar gastos innecesarios.\n\nMe entregó todo en tiempo y forma, siempre con muy buena predisposición y manteniendo una comunicación clara. Destaco especialmente su honestidad, corrección y la confianza que transmite durante todo el proceso.\n\nSin dudas, una persona muy recomendable para realizar trámites y gestiones. ¡Muchas gracias por el excelente trabajo!",
+      "texto": "⭐⭐⭐⭐⭐ Excelente experiencia. Le solicité varios informes y en todo momento me asesoró de manera clara y profesional, indicándome qué documentación era realmente necesaria y cuál no, lo que también me permitió evitar gastos innecesarios. Me entregó todo en tiempo y forma, siempre con muy buena predisposición y manteniendo una comunicación clara. Destaco especialmente su honestidad, corrección y la confianza que transmite durante todo el proceso. Sin dudas, una persona muy recomendable para realizar trámites y gestiones. ¡Muchas gracias por el excelente trabajo!",
       "respuesta": "Muchas gracias por tus palabras, Luciano! Me alegra mucho haberte podido orientar bien con los informes y que hayas valorado la honestidad, que para mí es fundamental. Gracias por la confianza y un abrazo grande!",
       "fechaRespuesta": "2026-10-13"
     },
@@ -816,7 +832,7 @@
       "cliente": "Maria Gimena Trepat",
       "estrellas": 5,
       "texto": "Excelente la gestión. Información y costos claros. El trámite fue realizado en los tiempos acordados. Muy recomendable.",
-      "respuesta": "Muchas gracias, Gimena!  Un saludo grande!",
+      "respuesta": "Muchas gracias, Gimena! Un saludo grande!",
       "fechaRespuesta": "2026-10-13"
     },
     {
@@ -920,7 +936,7 @@
       "cliente": "Matias Dell Amerlina Rios",
       "estrellas": 5,
       "texto": "Los contacté online porque necesitaba conseguir unas actas, me contestaron super rápido, muy profesional y terminaron haciendo un excelente trabajo. Totalmente recomendable y los contactaría devuelta si hiciera falta",
-      "respuesta": "Muchas gracias, Matias!  Gracias por la confianza y por recomendarme, un abrazo grande!",
+      "respuesta": "Muchas gracias, Matias! Gracias por la confianza y por recomendarme, un abrazo grande!",
       "fechaRespuesta": "2026-10-13"
     },
     {
@@ -928,7 +944,7 @@
       "cliente": "Pedro Colombo",
       "estrellas": 5,
       "texto": "",
-      "respuesta": "Muchas gracias, Pedro!  Gracias por la confianza y por recomendarme, un abrazo grande!",
+      "respuesta": "Muchas gracias, Pedro! Gracias por la confianza y por recomendarme, un abrazo grande!",
       "fechaRespuesta": "2026-10-13"
     },
     {
@@ -936,7 +952,7 @@
       "cliente": "Marcela Francisca Guzman Turco",
       "estrellas": 5,
       "texto": "Súper profesional y confiable.!!",
-      "respuesta": "Muchas gracias, Marcela!  Gracias por la confianza y por recomendarme, un abrazo grande!",
+      "respuesta": "Muchas gracias, Marcela! Gracias por la confianza y por recomendarme, un abrazo grande!",
       "fechaRespuesta": "2026-10-13"
     },
     {
@@ -983,7 +999,7 @@
       "fecha": "2026-08-27",
       "cliente": "Rosario Lamberti",
       "estrellas": 5,
-      "texto": "Excelente atención,  rapidez y solidez, gente confiable.",
+      "texto": "Excelente atención, rapidez y solidez, gente confiable.",
       "respuesta": "Muchas gracias, Rosario! Es un placer brindar una excelente atención. Quedamos en contacto y a tu disposición para futuras gestiones.",
       "fechaRespuesta": "2026-09-07"
     },
@@ -1103,7 +1119,7 @@
       "fecha": "2026-08-11",
       "cliente": "Ceci Mollo",
       "estrellas": 5,
-      "texto": "Gracias por el servicio, realmente un profesionalismo sin igual.\nLos conoci por la página web y confie al leer las referencias y no me equivoque. Agradecida por la excelente atención, en dos dias tuve mi documento.",
+      "texto": "Gracias por el servicio, realmente un profesionalismo sin igual. Los conoci por la página web y confie al leer las referencias y no me equivoque. Agradecida por la excelente atención, en dos dias tuve mi documento.",
       "respuesta": "¡Qué lindo mensaje, Ceci! Muchísimas gracias por animarte a confiar en nuestro trabajo a través de la página web. Un placer enorme ayudarte!",
       "fechaRespuesta": "2026-08-13"
     },
@@ -1119,7 +1135,7 @@
       "fecha": "2026-08-07",
       "cliente": "Falsa Escuadra",
       "estrellas": 5,
-      "texto": "En esta semana necesitaba hacer un informe de dominio de una propiedad, no tenia muchos datos mas que el numero de partida.\nSantiago me explico paso los pasos que necesitaba hacer para llegar al informe de dominio con la poca info que tenia, hasta me mando audios para explicarme bien todos los pasos que iba hacer, fue muy prolijo en todo momento, me paso las constancias de todos los documentos que pidio y una vez que el tuvo los diferentes documentos, se tomo las molestias de explicarme lo que estaba leyendo, me tuvo toda la paciencia, me acompaño en todo momento. Ojala su atencion no decaiga nunca\n\nP/d: cabe destacar que todo esto se hizo a distancia, yo vivo en zarate y el gestor esta en la plata",
+      "texto": "En esta semana necesitaba hacer un informe de dominio de una propiedad, no tenia muchos datos mas que el numero de partida. Santiago me explico paso los pasos que necesitaba hacer para llegar al informe de dominio con la poca info que tenia, hasta me mando audios para explicarme bien todos los pasos que iba hacer, fue muy prolijo en todo momento, me paso las constancias de todos los documentos que pidio y una vez que el tuvo los diferentes documentos, se tomo las molestias de explicarme lo que estaba leyendo, me tuvo toda la paciencia, me acompaño en todo momento. Ojala su atencion no decaiga nunca P/d: cabe destacar que todo esto se hizo a distancia, yo vivo en zarate y el gestor esta en la plata",
       "respuesta": "¡Muchísimas gracias por tomarte el tiempo de dejar este mensaje tan lindo! Me alegra un montón haberte podido ayudar a la distancia con el informe y que te hayas sentido acompañado en cada paso. ¡Un gran saludo y a tu disposición para lo que necesites!",
       "fechaRespuesta": "2026-08-13"
     },
@@ -1127,7 +1143,7 @@
       "fecha": "2026-08-07",
       "cliente": "Verónica Guimil",
       "estrellas": 5,
-      "texto": "Buenas tardes hoy paso por acá porque no podría dejar de contarles y recomendarles GESTORIA LA PLATA. Realmente fueron de mucha ayuda,  me resolvieron en tiempo récord. Más que rápido en horas tenía mis tramites pendientes ya resueltos. De una manera muy eficaz y muy amables. Excelente servicios yo les doy más de 5 estrellas chicos. Da gusto trabajar con ustedes. Excelente , felicitaciones y muchas gracias.\nVerónica Güimil.\nTasadora, corredora y martillera pública.\nMatricula 640 CPMCAL.",
+      "texto": "Buenas tardes hoy paso por acá porque no podría dejar de contarles y recomendarles GESTORIA LA PLATA. Realmente fueron de mucha ayuda, me resolvieron en tiempo récord. Más que rápido en horas tenía mis tramites pendientes ya resueltos. De una manera muy eficaz y muy amables. Excelente servicios yo les doy más de 5 estrellas chicos. Da gusto trabajar con ustedes. Excelente , felicitaciones y muchas gracias. Verónica Güimil. Tasadora, corredora y martillera pública. Matricula 640 CPMCAL.",
       "respuesta": "¡Muchísimas gracias por tu hermoso mensaje y por la recomendación, Verónica! Me alegra muchísimo haber resuelto tus trámites en tiempo récord. Es un verdadero gusto colaborar profesionales como vos. Quedo a tu entera disposición para lo que necesites!",
       "fechaRespuesta": "2026-08-13"
     },
@@ -1183,7 +1199,7 @@
       "fecha": "2026-07-28",
       "cliente": "Agustina Sosa",
       "estrellas": 5,
-      "texto": "Muy conforme con el servicio del gestor Santiago!! Pedí informe de dominio para Usucapion teniendo muy poca información luego de ya haber consultado con otros gestores y que me rechazaran el accedió,\npudo rastrearme todo y pedir el informe final a tiempo. Además de su amabilidad y tiempo para explicarme todo el proceso, contenta con el trabajo gracias.",
+      "texto": "Muy conforme con el servicio del gestor Santiago!! Pedí informe de dominio para Usucapion teniendo muy poca información luego de ya haber consultado con otros gestores y que me rechazaran el accedió, pudo rastrearme todo y pedir el informe final a tiempo. Además de su amabilidad y tiempo para explicarme todo el proceso, contenta con el trabajo gracias.",
       "respuesta": "Muchas gracias, Agustina! Me alegra mucho haber podido resolver tu informe de dominio y acompañarte en cada paso del proceso. Fue un gusto ayudarte a conseguir esa información cuando parecía complicado. Quedo a tu disposición para lo que necesites!",
       "fechaRespuesta": "2026-08-04"
     },
@@ -1191,7 +1207,7 @@
       "fecha": "2026-07-27",
       "cliente": "Lourdes Humerez",
       "estrellas": 5,
-      "texto": "Deposité toda mi fe y fui más que vendecida!! En 72hs resolvieron mi tramite!!!\nA partir de hoy son de mi absoluta confianza, éxitos!!",
+      "texto": "Deposité toda mi fe y fui más que vendecida!! En 72hs resolvieron mi tramite!!! A partir de hoy son de mi absoluta confianza, éxitos!!",
       "respuesta": "Muchas gracias por tus palabras, Lourdes! Me alegra muchísimo haber resuelto tu trámite tan rápido y, sobre todo, contar con tu confianza. Te agradezco quedo a tu entera disposición para lo que necesites. ¡Muchos éxitos para vos también!",
       "fechaRespuesta": "2026-08-04"
     },
@@ -1207,7 +1223,7 @@
       "fecha": "2026-07-22",
       "cliente": "Top Racing",
       "estrellas": 5,
-      "texto": "Excelente la atención.\nMe respondieron a los minutos que escribi, transferí para lo que necesitaba y a las 48 hs enviaron la documentación completa.\nSuper recomendables, los encontre x google\nSaludos\nLaura Occhiuzzi",
+      "texto": "Excelente la atención. Me respondieron a los minutos que escribi, transferí para lo que necesitaba y a las 48 hs enviaron la documentación completa. Super recomendables, los encontre x google Saludos Laura Occhiuzzi",
       "respuesta": "¡Muchas gracias, Laura! Qué bueno que nos encontramos y que pudimos resolver tu documentación rápido. Te agradezco mucho la confianza y la recomendación. ¡Quedo a tu entera disposición para lo que necesites! Saludos.",
       "fechaRespuesta": "2026-08-04"
     },
@@ -1215,7 +1231,7 @@
       "fecha": "2026-07-22",
       "cliente": "Jose leonardo Morbiato",
       "estrellas": 5,
-      "texto": "Excelente atención, muy atento a todas mis consultas.\nMuy recomendable.",
+      "texto": "Excelente atención, muy atento a todas mis consultas. Muy recomendable.",
       "respuesta": "Muchas gracias, José ! Me alegra haber podido despejar todas tus consultas y ayudarte con tu trámite. Te agradezco mucho la recomendación y quedo a tu entera disposición para lo que necesites. ¡Saludos!",
       "fechaRespuesta": "2026-08-04"
     },
@@ -1239,7 +1255,7 @@
       "fecha": "2026-07-14",
       "cliente": "Karina Gutierrez",
       "estrellas": 5,
-      "texto": "La verdad los contraté y me sacaron todas las dudas al instante muy buena atención en 3 días me solucionaron todo y me dieron los papeles que me costó tanto buscar y no encontraba solución y ellos me lo solucionaron con una rapidez y estuvieron atentos en todo momento la verdad lo recomiendo y me dieron el acta  de matrimonio con la ractifacion como tiene que ser la verdad muy recomendables",
+      "texto": "La verdad los contraté y me sacaron todas las dudas al instante muy buena atención en 3 días me solucionaron todo y me dieron los papeles que me costó tanto buscar y no encontraba solución y ellos me lo solucionaron con una rapidez y estuvieron atentos en todo momento la verdad lo recomiendo y me dieron el acta de matrimonio con la ractifacion como tiene que ser la verdad muy recomendables",
       "respuesta": "Muchas gracias por tus palabras y recomendación, Karina! Estamos en contacto para lo que necesites. Saludos!",
       "fechaRespuesta": "2026-08-04"
     },
@@ -1263,7 +1279,7 @@
       "fecha": "2026-07-11",
       "cliente": "Ana Maria Morgillo",
       "estrellas": 5,
-      "texto": "Recomendable ,eficaz, muy serio en su trabajo  es lo mejor  , seguro , serio y lo más importante\nResponsable gracias por todo Santiago.",
+      "texto": "Recomendable ,eficaz, muy serio en su trabajo es lo mejor , seguro , serio y lo más importante Responsable gracias por todo Santiago.",
       "respuesta": "",
       "fechaRespuesta": null
     },
@@ -1335,7 +1351,7 @@
       "fecha": "2026-06-24",
       "cliente": "Roxana Elizabeth",
       "estrellas": 5,
-      "texto": "Tramite desde la provincia de Salta pidiendo una partida de nacimiento de la plata provincia de Buenos aires. Ya que no esta digitalizada. Y me contestan al instante y te lo solucionan al otro dia a primera hora.\nExcelente!!!! Super recomendable",
+      "texto": "Tramite desde la provincia de Salta pidiendo una partida de nacimiento de la plata provincia de Buenos aires. Ya que no esta digitalizada. Y me contestan al instante y te lo solucionan al otro dia a primera hora. Excelente!!!! Super recomendable",
       "respuesta": "¡Muchas gracias, Juan Carlos! 😊 Me alegra mucho que te haya sorprendido la rapidez del trámite. Gracias también por tus palabras y por la recomendación. ¡Un gusto haberte ayudado!",
       "fechaRespuesta": "2026-07-08"
     },
@@ -1463,7 +1479,7 @@
       "fecha": "2026-05-22",
       "cliente": "Natalia camara",
       "estrellas": 5,
-      "texto": "Sin duda mis van las cinco estrellas. Muchas gracias Santiago por la atención y la solución inmediata en la busqueda.\nNo solo los recomiendo, si no que volveré a llamarlos cuando necesite alguna gestión.\nNuevamente muchas gracias! Saludos",
+      "texto": "Sin duda mis van las cinco estrellas. Muchas gracias Santiago por la atención y la solución inmediata en la busqueda. No solo los recomiendo, si no que volveré a llamarlos cuando necesite alguna gestión. Nuevamente muchas gracias! Saludos",
       "respuesta": "Muchísimas gracias, Natalia! Nos alegra un montón haberte dado una solución inmediata con la búsqueda. Estamos a disposición para cuando vuelvas a necesitarnos para cualquier otra gestión. Un saludo grande!",
       "fechaRespuesta": "2026-06-04"
     },
@@ -1487,8 +1503,8 @@
       "fecha": "2026-05-20",
       "cliente": "GDC",
       "estrellas": 5,
-      "texto": "Quiero destacar el excelente trabajo y profesionalismo de GESTOR LA PLATA, y especialmente agradecer a Santiago, quien me acompañó durante todo el proceso con una atención y dedicación impecables. Desde el primer momento estuvo siempre disponible para responder mis dudas, mantenerme informado y brindarme tranquilidad en cada etapa.\n\nTodo el trámite fue manejado completamente desde el exterior, y aun así la experiencia fue excelente gracias a la rapidez, organización y efectividad con la que trabajaron. La comunicación fue siempre clara y profesional, algo que realmente marca la diferencia cuando uno está lejos.\n\nLo más increíble fue que lograron encontrar el acta de nacimiento de mi bisabuela, un documento que sinceramente yo creía imposible de localizar después de tantos años. Gracias a la experiencia y compromiso de Santiago y todo el equipo, pudieron resolver algo de enorme valor personal y familiar para mí.\n\nQuiero resaltar no solo la eficiencia del servicio, sino también la calidad humana y predisposición constante para ayudar. Hoy en día es difícil encontrar personas que trabajen con este nivel de compromiso y responsabilidad.\n\nSin dudas recomiendo ampliamente a GESTOR LA PLATA y especialmente a Santiago para cualquier tipo de trámite o gestión, sobre todo para quienes vivimos en el exterior y necesitamos confiar en alguien serio y eficiente. Estoy muy agradecido y seguramente volveré a solicitar sus servicios en el futuro.",
-      "respuesta": "Muchísimas gracias por una reseña tan detallada y cálida! Nos alegra profundamente haber acortado las distancias y brindarte esa tranquilidad tan necesaria cuando se gestiona todo desde el exterior.\n\nHaber localizado el acta de tu bisabuela y resolver un trámite con tanto valor familiar es la mayor satisfacción!\n\nEstamos sumamente agradecidos por tu confianza y por recomendarnos de esta manera. Acá estaremos siempre a disposición para cuando vuelvas a necesitarnos! Un saludo grande!",
+      "texto": "Quiero destacar el excelente trabajo y profesionalismo de GESTOR LA PLATA, y especialmente agradecer a Santiago, quien me acompañó durante todo el proceso con una atención y dedicación impecables. Desde el primer momento estuvo siempre disponible para responder mis dudas, mantenerme informado y brindarme tranquilidad en cada etapa. Todo el trámite fue manejado completamente desde el exterior, y aun así la experiencia fue excelente gracias a la rapidez, organización y efectividad con la que trabajaron. La comunicación fue siempre clara y profesional, algo que realmente marca la diferencia cuando uno está lejos. Lo más increíble fue que lograron encontrar el acta de nacimiento de mi bisabuela, un documento que sinceramente yo creía imposible de localizar después de tantos años. Gracias a la experiencia y compromiso de Santiago y todo el equipo, pudieron resolver algo de enorme valor personal y familiar para mí. Quiero resaltar no solo la eficiencia del servicio, sino también la calidad humana y predisposición constante para ayudar. Hoy en día es difícil encontrar personas que trabajen con este nivel de compromiso y responsabilidad. Sin dudas recomiendo ampliamente a GESTOR LA PLATA y especialmente a Santiago para cualquier tipo de trámite o gestión, sobre todo para quienes vivimos en el exterior y necesitamos confiar en alguien serio y eficiente. Estoy muy agradecido y seguramente volveré a solicitar sus servicios en el futuro.",
+      "respuesta": "Muchísimas gracias por una reseña tan detallada y cálida! Nos alegra profundamente haber acortado las distancias y brindarte esa tranquilidad tan necesaria cuando se gestiona todo desde el exterior. Haber localizado el acta de tu bisabuela y resolver un trámite con tanto valor familiar es la mayor satisfacción! Estamos sumamente agradecidos por tu confianza y por recomendarnos de esta manera. Acá estaremos siempre a disposición para cuando vuelvas a necesitarnos! Un saludo grande!",
       "fechaRespuesta": "2026-06-04"
     },
     {
@@ -1527,7 +1543,7 @@
       "fecha": "2026-05-14",
       "cliente": "Blas agustin moreyra",
       "estrellas": 5,
-      "texto": "Un genio Santi!  Es un excelente gestor, supo gestionarme todo lo que necesitaba con rapidez y profesionalismo, si me surgía alguna duda estaba en todo momento para aclararla! Súper recomendable",
+      "texto": "Un genio Santi! Es un excelente gestor, supo gestionarme todo lo que necesitaba con rapidez y profesionalismo, si me surgía alguna duda estaba en todo momento para aclararla! Súper recomendable",
       "respuesta": "¡Qué grande Agus, gracias por la reseña! Un placer enorme haberte podido resolver todo. Sabés que para cualquier consulta o trámite a futuro, acá estamos! 🙌✨",
       "fechaRespuesta": "2026-05-18"
     },
@@ -1575,7 +1591,7 @@
       "fecha": "2026-04-25",
       "cliente": "Lidia Saj",
       "estrellas": 5,
-      "texto": "Muy buena atención, en dos días consiguieron  lo que necesitaba, muy atentos, siempre estuvieron en comunicación conmigo, muy responsable, confiabilidad, los recomiendo, ESTOY MUY AGRADECIDA👌👌.",
+      "texto": "Muy buena atención, en dos días consiguieron lo que necesitaba, muy atentos, siempre estuvieron en comunicación conmigo, muy responsable, confiabilidad, los recomiendo, ESTOY MUY AGRADECIDA👌👌.",
       "respuesta": "¡Hola Lidia! Qué alegría enorme leer tu mensaje. Nos pone súper contentos haber podido resolver lo que necesitabas en esos dos días. Para nosotros es clave mantener una buena comunicación en todo momento para que te sientas tranquila. ¡NOSOTROS ESTAMOS MUY AGRADECIDOS con vos por tu confianza y por recomendarnos! 👌👌 Acá estamos para lo que necesites!",
       "fechaRespuesta": "2026-04-27"
     },
@@ -1583,7 +1599,7 @@
       "fecha": "2026-04-24",
       "cliente": "Natalia Yanina Paz",
       "estrellas": 5,
-      "texto": "Excelente atención y compromiso con el trabajo encomendado.  Muy recomendable.",
+      "texto": "Excelente atención y compromiso con el trabajo encomendado. Muy recomendable.",
       "respuesta": "¡Hola Natalia! Muchas gracias por tus palabras. Nos pone muy contentos saber que quedaste conforme con la atención y con cómo resolvimos tu trámite. ¡Gracias por recomendarnos, estamos acá para lo que necesites!",
       "fechaRespuesta": "2026-04-27"
     },
@@ -1591,7 +1607,7 @@
       "fecha": "2026-04-23",
       "cliente": "Alannah Biancuzzo",
       "estrellas": 5,
-      "texto": "Wonderful service! Santiago is so efficient and a great communicator.\nI got what I needed overnight. Highly recommend their services!",
+      "texto": "Wonderful service! Santiago is so efficient and a great communicator. I got what I needed overnight. Highly recommend their services!",
       "respuesta": "¡Gracias por tus palabras, Alannah! Mi objetivo es siempre ofrecer un servicio eficiente y cumplir con los tiempos de mis clientes. Me alegra que hayamos podido gestionar todo de un día para el otro. ¡Quedo a tu disposición para lo que necesites!",
       "fechaRespuesta": "2026-04-24"
     },
@@ -1599,7 +1615,7 @@
       "fecha": "2026-04-22",
       "cliente": "Maria Ines Corbani",
       "estrellas": 5,
-      "texto": "Excelente atención  !! Le he encargado certificados de nacimiento, penales y matrimonio con Apostillas de la Haya y me lo ha resuelto en muy poco tiempo .Trato muy cercano y amable. Lo Recomiendo!",
+      "texto": "Excelente atención !! Le he encargado certificados de nacimiento, penales y matrimonio con Apostillas de la Haya y me lo ha resuelto en muy poco tiempo .Trato muy cercano y amable. Lo Recomiendo!",
       "respuesta": "¡Muchas gracias, Inés! Fue un placer ayudarte con tus trámites. Sé lo importante que es tener los certificados y las apostillas listas rápido, así que me alegra mucho haber podido resolverlo en poco tiempo. ¡Gracias por confiar en mí y por tu recomendación!",
       "fechaRespuesta": "2026-04-24"
     },
@@ -1623,7 +1639,7 @@
       "fecha": "2026-04-15",
       "cliente": "Maru Clausi",
       "estrellas": 5,
-      "texto": "Excelente servicio! Súper rápido el envío de la documentación!\nLo recomiendo",
+      "texto": "Excelente servicio! Súper rápido el envío de la documentación! Lo recomiendo",
       "respuesta": "¡Mil gracias, Maru! Qué bueno que todo llegó a tiempo. Intento que el proceso sea lo más ágil posible para que mis clientes tengan sus papeles sin vueltas. ¡Un placer haberte ayudado!",
       "fechaRespuesta": "2026-04-24"
     },
@@ -1639,7 +1655,7 @@
       "fecha": "2026-03-31",
       "cliente": "Veronica Tamplin",
       "estrellas": 5,
-      "texto": "Santiago es un gestor  rápido, eficaz , atento y educado !! Lo  súper recomiendo, más para los que no entendemos nada  de estás cuestiones  y necesitamos estar seguros y tranquilos!!!Gracias por todo!!!",
+      "texto": "Santiago es un gestor rápido, eficaz , atento y educado !! Lo súper recomiendo, más para los que no entendemos nada de estás cuestiones y necesitamos estar seguros y tranquilos!!!Gracias por todo!!!",
       "respuesta": "¡Gracias, Verónica! Un placer haber podido ayudarte. Para eso estamos: para que no tengas que preocuparte por nada y todo salga bien. ¡Cuando necesites, acá nos encontrás! 🙌",
       "fechaRespuesta": "2026-04-01"
     },
@@ -1663,7 +1679,7 @@
       "fecha": "2026-03-25",
       "cliente": "Vicky Perri",
       "estrellas": 5,
-      "texto": "Excelente gestión, un servicio muy eficiente y con un trato muy cordial.\nPedí información para una sucesión en Mendoza, el trámite lo hicieron en tiempo y forma y al finalizar, acompañan un informe detallado\nLo recomiendo",
+      "texto": "Excelente gestión, un servicio muy eficiente y con un trato muy cordial. Pedí información para una sucesión en Mendoza, el trámite lo hicieron en tiempo y forma y al finalizar, acompañan un informe detallado Lo recomiendo",
       "respuesta": "¡Muchas gracias, Vicky! nos alegramos de haber podido ayudarte con todo desde acá. ¡Cuando necesites, ya sabés dónde encontrarnos! 🙌",
       "fechaRespuesta": "2026-04-01"
     },
@@ -1679,15 +1695,15 @@
       "fecha": "2026-03-11",
       "cliente": "Nicolás Derico",
       "estrellas": 5,
-      "texto": "Necesitaba el acta de nacimiento y le escribí a Santiago a las 8 AM. Use el servicio exprés. Para las 10 de la mañana ya la tenia, firmada.\n\nRecomendadisimo!",
-      "respuesta": "Nicolás, ¡muchas gracias por la reseña!\nMe alegra mucho haber podido ayudarte y que el servicio exprés haya cumplido: mensaje a las 8 y acta lista a las 10, misión cumplida 💪\nGracias por la confianza y por recomendar. ¡Cuando necesites otra acta o trámite, acá estoy! Saludos!!",
+      "texto": "Necesitaba el acta de nacimiento y le escribí a Santiago a las 8 AM. Use el servicio exprés. Para las 10 de la mañana ya la tenia, firmada. Recomendadisimo!",
+      "respuesta": "Nicolás, ¡muchas gracias por la reseña! Me alegra mucho haber podido ayudarte y que el servicio exprés haya cumplido: mensaje a las 8 y acta lista a las 10, misión cumplida 💪 Gracias por la confianza y por recomendar. ¡Cuando necesites otra acta o trámite, acá estoy! Saludos!!",
       "fechaRespuesta": "2026-03-11"
     },
     {
       "fecha": "2026-03-10",
       "cliente": "Cristian Perez",
       "estrellas": 5,
-      "texto": "⭐⭐⭐⭐⭐\nExcelente asesoramiento. Gracias a Santiago por la ayuda durante todo el proceso. Yo solo tenía el número de partida inmobiliaria y, con su orientación, pude llegar al informe de dominio sin problemas. Todo salió perfecto y pude avanzar con la compra con tranquilidad y sin riesgos. Muy recomendable.",
+      "texto": "⭐⭐⭐⭐⭐ Excelente asesoramiento. Gracias a Santiago por la ayuda durante todo el proceso. Yo solo tenía el número de partida inmobiliaria y, con su orientación, pude llegar al informe de dominio sin problemas. Todo salió perfecto y pude avanzar con la compra con tranquilidad y sin riesgos. Muy recomendable.",
       "respuesta": "¡Muchas gracias, Cristian! Me alegra saber que el asesoramiento te sirvió para poder avanzar desde la partida inmobiliaria hasta el informe de dominio sin inconvenientes. La idea es justamente poder dar claridad en estos procesos para comprar con tranquilidad. Quedo a disposición para cualquier otra consulta. ¡Gracias por confiar!",
       "fechaRespuesta": "2026-03-10"
     },
@@ -1727,7 +1743,7 @@
       "fecha": "2025-12-03",
       "cliente": "ESTUDIO PELOZO",
       "estrellas": 5,
-      "texto": "La atención es EXCELENTE, rapidez, calidad y muy respetuoso.  Si necesitan este servicio , no duden en hacerlo con Santiago.",
+      "texto": "La atención es EXCELENTE, rapidez, calidad y muy respetuoso. Si necesitan este servicio , no duden en hacerlo con Santiago.",
       "respuesta": "¡Muchas gracias, Estudio Pelozo! Valoro mucho tus palabras sobre la rapidez y calidad del servicio. Es un gusto poder ayudar. ¡Gracias por la recomendación!",
       "fechaRespuesta": "2026-03-03"
     },
@@ -1743,7 +1759,7 @@
       "fecha": "2025-10-14",
       "cliente": "Victoria Bellomo",
       "estrellas": 5,
-      "texto": "Me enviaron una partida de nacimiento en un día!\nRecomiendo 👏🏼",
+      "texto": "Me enviaron una partida de nacimiento en un día! Recomiendo 👏🏼",
       "respuesta": "¡Muchas gracias, Victoria! Nos alegra mucho haber podido enviarte tu partida de nacimiento en solo 24 horas. Sabemos que estos documentos suelen ser urgentes y nuestra prioridad es la rapidez. ¡Gracias por la recomendación! 👏🏼",
       "fechaRespuesta": "2026-03-03"
     },
@@ -1799,7 +1815,7 @@
       "fecha": "2025-08-08",
       "cliente": "pablo esteban saravia perez",
       "estrellas": 5,
-      "texto": "Impecable su trabajo desde el inicio hasta el fin, recomendable  100%, soy del interior de argentina y realizó de manera sobresaliente varios trabajos",
+      "texto": "Impecable su trabajo desde el inicio hasta el fin, recomendable 100%, soy del interior de argentina y realizó de manera sobresaliente varios trabajos",
       "respuesta": "¡Muchas gracias por tus palabras, Pablo! Nos alegra mucho haberte ayudado con tus gestiones desde el interior del país. Nuestra prioridad es que, sin importar la distancia, cada cliente sienta que su trámite está en buenas manos de principio a fin. ¡Gracias por recomendarnos al 100%!",
       "fechaRespuesta": "2026-03-03"
     },
@@ -1807,7 +1823,7 @@
       "fecha": "2025-08-07",
       "cliente": "Sol Bianchini",
       "estrellas": 5,
-      "texto": "Excelente! Impecable y un trato genial!\nLe pasé los datos y en un ratito ya me envió el acta que necesitaba de manera urgente.\nSuper recomiendo",
+      "texto": "Excelente! Impecable y un trato genial! Le pasé los datos y en un ratito ya me envió el acta que necesitaba de manera urgente. Super recomiendo",
       "respuesta": "¡Muchas gracias, Sol! Nos alegra muchísimo haber podido resolver tu acta urgente en tan poco tiempo. Sabemos que cuando hay un trámite pendiente, la rapidez es fundamental. ¡Gracias por destacar el trato y por tu súper recomendación!",
       "fechaRespuesta": "2026-03-03"
     },
@@ -1887,7 +1903,7 @@
       "fecha": "2025-06-11",
       "cliente": "Keila Moreno",
       "estrellas": 5,
-      "texto": "No hay mejor palabra que EXCELENTE!!\nSantiago estamos más que agradecidos con todo el servicio brindado. Superó ampliamente nuestras expectativas, además de ser super confiable, amable, eficiente, empático, profesional y podría seguir. Se los recomiendo mucho a todos, no se van a arrepentir! El mejor gestor de La Plata!!",
+      "texto": "No hay mejor palabra que EXCELENTE!! Santiago estamos más que agradecidos con todo el servicio brindado. Superó ampliamente nuestras expectativas, además de ser super confiable, amable, eficiente, empático, profesional y podría seguir. Se los recomiendo mucho a todos, no se van a arrepentir! El mejor gestor de La Plata!!",
       "respuesta": "¡Muchísimas gracias, Keila! De verdad me emociona leer tu mensaje. Me alegra saber que quedaron tan conformes. Un placer enorme haberlos acompañado en el trámite 🙌🏼",
       "fechaRespuesta": "2025-06-25"
     },
@@ -1895,7 +1911,7 @@
       "fecha": "2025-06-04",
       "cliente": "Alexia Rodriguez",
       "estrellas": 5,
-      "texto": "Servicio 10/10. Rapidez, simplicidad, y atención diferenciada.\nGracias Santiago!",
+      "texto": "Servicio 10/10. Rapidez, simplicidad, y atención diferenciada. Gracias Santiago!",
       "respuesta": "¡Gracias Alexia! Qué lindo saber que valorás el servicio. Un placer haber podido ayudarte de forma rápida y clara. ¡Hasta la próxima!",
       "fechaRespuesta": "2025-06-25"
     },
@@ -1903,7 +1919,7 @@
       "fecha": "2025-05-13",
       "cliente": "Silvana Roman",
       "estrellas": 5,
-      "texto": "Excelente la atención  y la rapidez con respecto a los trámites que solicite.Ademas de ser una persona Súper agradable !! Lo recomiendo a Santiago Ippolito el 100 x 100.",
+      "texto": "Excelente la atención y la rapidez con respecto a los trámites que solicite.Ademas de ser una persona Súper agradable !! Lo recomiendo a Santiago Ippolito el 100 x 100.",
       "respuesta": "¡Gracias Silvana! Qué lindo leer tus palabras. Me alegra mucho que te hayas sentido bien atendida y que todo haya salido rápido. Un placer enorme ayudarte 🙌🏼",
       "fechaRespuesta": "2025-06-25"
     },
@@ -1911,7 +1927,7 @@
       "fecha": "2025-05-06",
       "cliente": "vanesa lorena torres",
       "estrellas": 5,
-      "texto": "Soy de la provincia de San Luis ,me comunique con esta gestoría y no tengo palabras de agradecimiento,exelente atención ,rapidez y da mucha confianza.\nRECOMENDABLE 👏👏",
+      "texto": "Soy de la provincia de San Luis ,me comunique con esta gestoría y no tengo palabras de agradecimiento,exelente atención ,rapidez y da mucha confianza. RECOMENDABLE 👏👏",
       "respuesta": "¡Muchas gracias, Vanesa! Un placer enorme haberte acompañado desde lejos. Me alegra que te hayas sentido bien atendida y que todo haya sido claro y rápido. ¡Abrazo grande hasta San Luis! 👏",
       "fechaRespuesta": "2025-06-25"
     },
@@ -1967,7 +1983,7 @@
       "fecha": "2025-03-18",
       "cliente": "Alejandra Miranda",
       "estrellas": 5,
-      "texto": "Excelente! me consiguio las partidas que habia estado esperando por  8 meses sin exito,  en cuestion de 1 hora! no lo podia creer! Tener alguien confiable cuando estas afuera, te da mucha tranquilidad saber que ese tema esta resuelto. Gracias Santiago",
+      "texto": "Excelente! me consiguio las partidas que habia estado esperando por 8 meses sin exito, en cuestion de 1 hora! no lo podia creer! Tener alguien confiable cuando estas afuera, te da mucha tranquilidad saber que ese tema esta resuelto. Gracias Santiago",
       "respuesta": "¡Hola, Alejandra! Me alegra saber que pudimos ayudarte rápidamente con las partidas que necesitabas. Entiendo lo importante que es contar con alguien de confianza cuando estás lejos. ¡Gracias por confiar!​ Saludos!!!",
       "fechaRespuesta": "2025-03-19"
     },
@@ -1983,7 +1999,7 @@
       "fecha": "2025-03-14",
       "cliente": "Alicia Silva",
       "estrellas": 5,
-      "texto": "Santiago muchísimas gracias por el trámite realizado. Sos una persona sumamente expeditiva y muy agradable!!!\nLástima no haberme contactado antes contigo!",
+      "texto": "Santiago muchísimas gracias por el trámite realizado. Sos una persona sumamente expeditiva y muy agradable!!! Lástima no haberme contactado antes contigo!",
       "respuesta": "¡Alicia, muchísimas gracias por tu mensaje! 😊 Me alegra saber que quedaste conforme con el trámite. ¡Ojalá nos hubiéramos cruzado antes, pero lo importante es que ahora ya sabés que podés contar conmigo para lo que necesites! 😉 ¡Un gusto ayudarte! 🚀",
       "fechaRespuesta": "2025-03-18"
     },
@@ -1999,8 +2015,8 @@
       "fecha": "2025-01-23",
       "cliente": "Daniel WOWCZUK",
       "estrellas": 5,
-      "texto": "Mi experiencia con Santiago Ippolito de GESTOR LA PLATA fue excepcional. Desde el primer contacto, la comunicación fue rápida y clara. Necesitaba un informe de dominio para una propiedad en Provincia de Buenos Aires, y Santiago me proporcionó toda la información necesaria con precisión y paciencia.\n\nEl proceso fue manejado con mucha profesionalidad; siempre me mantuvieron informado sobre el avance del trámite, inclusive cuando hubo un pequeño error de tipeo que requirió una corrección. Los plazos estimados fueron cumplidos y el costo fue justo y transparente.\n\nAdemás, Santiago fue muy útil al responder preguntas adicionales y ofrecer recomendaciones para pasos futuros en el proceso, aunque no gestionara esa parte específicamente.\n\nDefinitivamente, recomendaría sus servicios a cualquiera que necesite gestión de trámites inmobiliarios en Provincia de Buenos Aires. Gracias por la excelente asistencia, Santiago!",
-      "respuesta": "¡Muchísimas gracias, Daniel! Aprecio enormemente tu comentario y me alegra saber que tu experiencia con GESTOR LA PLATA fue positiva. Siempre trabajamos para brindar un servicio claro, eficiente y transparente, así que saber que te sentiste bien acompañado en cada paso es muy gratificante.\n\nFue un placer ayudarte con el informe de dominio y responder tus consultas. Si en el futuro necesitás asistencia con cualquier otro trámite, contá conmigo. ¡Gracias por tu confianza y por recomendar nuestros servicios! Saludos!",
+      "texto": "Mi experiencia con Santiago Ippolito de GESTOR LA PLATA fue excepcional. Desde el primer contacto, la comunicación fue rápida y clara. Necesitaba un informe de dominio para una propiedad en Provincia de Buenos Aires, y Santiago me proporcionó toda la información necesaria con precisión y paciencia. El proceso fue manejado con mucha profesionalidad; siempre me mantuvieron informado sobre el avance del trámite, inclusive cuando hubo un pequeño error de tipeo que requirió una corrección. Los plazos estimados fueron cumplidos y el costo fue justo y transparente. Además, Santiago fue muy útil al responder preguntas adicionales y ofrecer recomendaciones para pasos futuros en el proceso, aunque no gestionara esa parte específicamente. Definitivamente, recomendaría sus servicios a cualquiera que necesite gestión de trámites inmobiliarios en Provincia de Buenos Aires. Gracias por la excelente asistencia, Santiago!",
+      "respuesta": "¡Muchísimas gracias, Daniel! Aprecio enormemente tu comentario y me alegra saber que tu experiencia con GESTOR LA PLATA fue positiva. Siempre trabajamos para brindar un servicio claro, eficiente y transparente, así que saber que te sentiste bien acompañado en cada paso es muy gratificante. Fue un placer ayudarte con el informe de dominio y responder tus consultas. Si en el futuro necesitás asistencia con cualquier otro trámite, contá conmigo. ¡Gracias por tu confianza y por recomendar nuestros servicios! Saludos!",
       "fechaRespuesta": "2025-02-26"
     },
     {
@@ -2015,7 +2031,7 @@
       "fecha": "2025-01-14",
       "cliente": "Sergio Esteban Isla Vitullo",
       "estrellas": 5,
-      "texto": "Lo busque por Google y tuve un poco de miedo al principio, pero luego vi sus reseñas, en 1 día me consiguió lo q necesitaba. Fue rápido, amable, muy buena onda.\nSuper recomendado",
+      "texto": "Lo busque por Google y tuve un poco de miedo al principio, pero luego vi sus reseñas, en 1 día me consiguió lo q necesitaba. Fue rápido, amable, muy buena onda. Super recomendado",
       "respuesta": "¡Gracias, Sergio! Me alegra que hayas confiado en el servicio y que todo haya salido rápido y bien. ¡A disposición cuando lo necesites!",
       "fechaRespuesta": "2025-02-26"
     },
@@ -2031,7 +2047,7 @@
       "fecha": "2024-12-12",
       "cliente": "Maria Silvina Sosa",
       "estrellas": 5,
-      "texto": "Excelente atención,  muy ágil y expeditivo, con responsabilidad. Muchas gracias",
+      "texto": "Excelente atención, muy ágil y expeditivo, con responsabilidad. Muchas gracias",
       "respuesta": "¡Gracias, Silvina! Valoramos mucho tu comentario. Siempre trabajamos con responsabilidad y eficiencia. ¡A disposición!",
       "fechaRespuesta": "2025-02-26"
     },
@@ -2039,7 +2055,7 @@
       "fecha": "2024-12-04",
       "cliente": "English Unlimited Institute",
       "estrellas": 5,
-      "texto": "Espectacular! Rapidez  y seriedad.Super conforme",
+      "texto": "Espectacular! Rapidez y seriedad.Super conforme",
       "respuesta": "¡Muchas gracias! Nos alegra saber que quedaste conforme. ¡Siempre a disposición!",
       "fechaRespuesta": "2025-02-26"
     },
@@ -2103,7 +2119,7 @@
       "fecha": "2024-10-17",
       "cliente": "Mariela Vazquez",
       "estrellas": 5,
-      "texto": "Excelente profesional, trato, cordialidad! Las búsquedas no fueron fáciles, pero apareció lo que necesitaba! .\n\nGracias por la paciencia y ayuda! Excelente trabajo! Gracias, gracias, gracias!",
+      "texto": "Excelente profesional, trato, cordialidad! Las búsquedas no fueron fáciles, pero apareció lo que necesitaba! . Gracias por la paciencia y ayuda! Excelente trabajo! Gracias, gracias, gracias!",
       "respuesta": "¡Mariela, muchísimas gracias por tus palabras! 😊 A veces las búsquedas se complican, pero lo importante es que encontramos lo que necesitabas. 🙌 Me alegra haber podido ayudarte y que la experiencia haya sido positiva. ¡Gracias, gracias, gracias a vos por la confianza! 🚀✨",
       "fechaRespuesta": "2025-03-18"
     },
@@ -2159,7 +2175,7 @@
       "fecha": "2024-08-29",
       "cliente": "Ariana Martinelli",
       "estrellas": 5,
-      "texto": "Muy buena atención ! Me re ayudaron y súper rápido !! Súper recomendado !!\nMil gracias :)",
+      "texto": "Muy buena atención ! Me re ayudaron y súper rápido !! Súper recomendado !! Mil gracias :)",
       "respuesta": "Muchas gracias Adriana por tus comentarios y calificacion!!! saludos!!",
       "fechaRespuesta": "2024-11-04"
     },
@@ -2183,8 +2199,8 @@
       "fecha": "2024-07-30",
       "cliente": "Diana Dos reis",
       "estrellas": 5,
-      "texto": "Tienen experiencia y conocimientos suficientes en el área que necesitas\nTe explican claramente los procesos y los costos asociados.\nCumplen con los plazos establecidos para la realización de los trámites.\nLos precios son razonables.\nExcelente atención!",
-      "respuesta": "Hola Diana!!\n\n¡Muchas gracias por tus amables palabras! Nos alegra saber que nuestra experiencia y conocimientos han sido útiles para ti. En Gestor La Plata, siempre nos esforzamos por explicar claramente los procesos y costos, así como cumplir con los plazos establecidos. Es un placer para nosotros saber que has quedado satisfecho con nuestra atención y precios.\n\nSi necesitas cualquier otra cosa en el futuro o tienes más preguntas, no dudes en contactarnos. ¡Estamos aquí para ayudarte!\n\n¡Gracias nuevamente y que tengas un excelente día!",
+      "texto": "Tienen experiencia y conocimientos suficientes en el área que necesitas Te explican claramente los procesos y los costos asociados. Cumplen con los plazos establecidos para la realización de los trámites. Los precios son razonables. Excelente atención!",
+      "respuesta": "Hola Diana!! ¡Muchas gracias por tus amables palabras! Nos alegra saber que nuestra experiencia y conocimientos han sido útiles para ti. En Gestor La Plata, siempre nos esforzamos por explicar claramente los procesos y costos, así como cumplir con los plazos establecidos. Es un placer para nosotros saber que has quedado satisfecho con nuestra atención y precios. Si necesitas cualquier otra cosa en el futuro o tienes más preguntas, no dudes en contactarnos. ¡Estamos aquí para ayudarte! ¡Gracias nuevamente y que tengas un excelente día!",
       "fechaRespuesta": "2024-08-04"
     },
     {
@@ -2192,7 +2208,7 @@
       "cliente": "Natalin Valeff",
       "estrellas": 5,
       "texto": "Muy eficiente y muy amable. Cumplió con todo en tiempo y forma!",
-      "respuesta": "Hola Natalin! \n\nMuchas gracias por tu comentario tan positivo. Nos alegra saber que encontraste nuestro servicio eficiente y amable, y que cumplimos con todo en tiempo y forma. En Gestor La Plata, nos esforzamos por ofrecer el mejor servicio posible y tu satisfacción es nuestra mayor recompensa.\n\nSi en el futuro necesitas asistencia adicional o tienes alguna pregunta, no dudes en ponerte en contacto con nosotros. ¡Estamos aquí para ayudarte!\n\nGracias nuevamente por tu confianza y recomendación.",
+      "respuesta": "Hola Natalin! Muchas gracias por tu comentario tan positivo. Nos alegra saber que encontraste nuestro servicio eficiente y amable, y que cumplimos con todo en tiempo y forma. En Gestor La Plata, nos esforzamos por ofrecer el mejor servicio posible y tu satisfacción es nuestra mayor recompensa. Si en el futuro necesitas asistencia adicional o tienes alguna pregunta, no dudes en ponerte en contacto con nosotros. ¡Estamos aquí para ayudarte! Gracias nuevamente por tu confianza y recomendación.",
       "fechaRespuesta": "2024-07-30"
     },
     {
@@ -2200,15 +2216,15 @@
       "cliente": "Melina del negro",
       "estrellas": 5,
       "texto": "Sin palabras del servicio...Estuve meses buscando una partida...los contacte por los comentarios que tenían en Google y la gestión fue impecable enseguida me localizaron la partida y me la enviaron... excelente servicio",
-      "respuesta": "Hola Meli! \n\nGracias por tomarte el tiempo de compartir tu experiencia. Nos alegra saber que quedaste satisfecha con nuestro servicio. Nuestra prioridad es ayudar a nuestros clientes de manera eficiente y nos complace saber que pudimos localizar y enviar tu partida rápidamente. ¡Tu recomendación significa mucho para nosotros!\n\nSaludos!!",
+      "respuesta": "Hola Meli! Gracias por tomarte el tiempo de compartir tu experiencia. Nos alegra saber que quedaste satisfecha con nuestro servicio. Nuestra prioridad es ayudar a nuestros clientes de manera eficiente y nos complace saber que pudimos localizar y enviar tu partida rápidamente. ¡Tu recomendación significa mucho para nosotros! Saludos!!",
       "fechaRespuesta": "2024-07-30"
     },
     {
       "fecha": "2024-07-25",
       "cliente": "Estefa Ge",
       "estrellas": 1,
-      "texto": "Contrate los servicios de Santiago, ya que vivo en Caba y necesitaba rectificar el acta de matrimonio de mi bisabuela, por la falta de omisión de una letra en su apellido, éste me sugirió que lo realizáramos por vía Judicial, ya que, según sus palabras cito :  “Los tiempos van a depender del juzgado de familia que actúe, algunos se demoran 2 a 3 meses, la cuestión es que si realiza una rectificación por vía administrativa se puede demorar entre 6 meses y 1 año”. Arrancamos con el trámite en Marzo 2023 y fui pagando: Gastos de inicio-Bono, 9 Ius, Honorarios mínimos según la ley “9 ius”  fue muchísimo dinero que fuimos pagando con mucho esfuerzo con mi madre, según requerimientos, más toda la documentación que aportamos para que se realice la rectificación. El 08 de noviembre del 2023 fue nuestra última comunicación, el 03 de Abril del 2024 volví a escribir y no tuvimos respuesta alguna, nos presentamos en la Embajada sin tener la documentación rectificada. Sinceramente nos sentimos decepcionadas, tristes por haber confiado, y estafadas por todo el dinero invertido en vano. No lo recomiendo!!!",
-      "respuesta": "Estimada Estefanía:\n\nGracias por su mensaje y por expresar sus inquietudes. Entendemos su frustración y queremos aclarar la situación actual del trámite de rectificación del acta de matrimonio de su bisabuela.\n\nA continuación, un resumen del proceso y los puntos clave:\n\nInicio del Trámite: Comenzamos el proceso en marzo de 2023, de acuerdo con la información proporcionada y las expectativas establecidas. Le notificamos que los tiempos de resolución pueden variar dependiendo del juzgado de familia.\n\nDocumentación Requerida: Durante el trámite, hemos solicitado documentación específica que es necesaria para la rectificación. Sin embargo, el procedimiento de rectificación judicial requiere la presentación de pruebas y documentos que deben ser aportados por las partes involucradas. En este caso, no hemos recibido toda la documentación requerida, y es fundamental para continuar con el proceso. El juzgado solicitaba acta de nacimiento del padre de su bisabuela, hasta no presentar esa documental no permitía seguir con el juicio de rectificacion.\n\nRol del Juzgado: En los casos de rectificación judicial, el juzgado es quien determina el curso del trámite y solicita la documentación adicional necesaria. Nuestro papel es asistir y preparar el expediente, pero la obtención de pruebas y la decisión final dependen del juzgado y de la documentación que se le presenta.\n\nDado que la documentación requerida no está disponible para nosotros y no puede ser proporcionada por usted en este momento, no es posible avanzar en el trámite. Le sugerimos que revise los requisitos del juzgado y considere otras opciones disponibles para avanzar en la rectificación.\n\nPara cualquier pregunta adicional o para discutir posibles pasos a seguir, por favor, contáctenos directamente a través de info@gestorlaplata.com / Whatsapp 221-488-6197. Estamos a su disposición para ofrecerle la orientación necesaria en esta situación.\n\nAgradecemos su comprensión y quedamos atentos a cualquier consulta adicional.\n\nAtentamente,\nSantiago Ippolito",
+      "texto": "Contrate los servicios de Santiago, ya que vivo en Caba y necesitaba rectificar el acta de matrimonio de mi bisabuela, por la falta de omisión de una letra en su apellido, éste me sugirió que lo realizáramos por vía Judicial, ya que, según sus palabras cito : “Los tiempos van a depender del juzgado de familia que actúe, algunos se demoran 2 a 3 meses, la cuestión es que si realiza una rectificación por vía administrativa se puede demorar entre 6 meses y 1 año”. Arrancamos con el trámite en Marzo 2023 y fui pagando: Gastos de inicio-Bono, 9 Ius, Honorarios mínimos según la ley “9 ius” fue muchísimo dinero que fuimos pagando con mucho esfuerzo con mi madre, según requerimientos, más toda la documentación que aportamos para que se realice la rectificación. El 08 de noviembre del 2023 fue nuestra última comunicación, el 03 de Abril del 2024 volví a escribir y no tuvimos respuesta alguna, nos presentamos en la Embajada sin tener la documentación rectificada. Sinceramente nos sentimos decepcionadas, tristes por haber confiado, y estafadas por todo el dinero invertido en vano. No lo recomiendo!!!",
+      "respuesta": "Estimada Estefanía: Gracias por su mensaje y por expresar sus inquietudes. Entendemos su frustración y queremos aclarar la situación actual del trámite de rectificación del acta de matrimonio de su bisabuela. A continuación, un resumen del proceso y los puntos clave: Inicio del Trámite: Comenzamos el proceso en marzo de 2023, de acuerdo con la información proporcionada y las expectativas establecidas. Le notificamos que los tiempos de resolución pueden variar dependiendo del juzgado de familia. Documentación Requerida: Durante el trámite, hemos solicitado documentación específica que es necesaria para la rectificación. Sin embargo, el procedimiento de rectificación judicial requiere la presentación de pruebas y documentos que deben ser aportados por las partes involucradas. En este caso, no hemos recibido toda la documentación requerida, y es fundamental para continuar con el proceso. El juzgado solicitaba acta de nacimiento del padre de su bisabuela, hasta no presentar esa documental no permitía seguir con el juicio de rectificacion. Rol del Juzgado: En los casos de rectificación judicial, el juzgado es quien determina el curso del trámite y solicita la documentación adicional necesaria. Nuestro papel es asistir y preparar el expediente, pero la obtención de pruebas y la decisión final dependen del juzgado y de la documentación que se le presenta. Dado que la documentación requerida no está disponible para nosotros y no puede ser proporcionada por usted en este momento, no es posible avanzar en el trámite. Le sugerimos que revise los requisitos del juzgado y considere otras opciones disponibles para avanzar en la rectificación. Para cualquier pregunta adicional o para discutir posibles pasos a seguir, por favor, contáctenos directamente a través de info@gestorlaplata.com / Whatsapp 221-488-6197. Estamos a su disposición para ofrecerle la orientación necesaria en esta situación. Agradecemos su comprensión y quedamos atentos a cualquier consulta adicional. Atentamente, Santiago Ippolito",
       "fechaRespuesta": "2024-07-30"
     },
     {
@@ -2216,7 +2232,7 @@
       "cliente": "Nico Guevara",
       "estrellas": 5,
       "texto": "Excelente gestor!! Con mucha paciencia me explico cada paso que debíamos hacer para realizar el tramite. Muy recomendable.",
-      "respuesta": "Hola Nico! Muchas gracias por tus amables palabras. Nos complace saber que nuestro gestor te brindó la paciencia y la claridad necesarias para realizar el trámite. Nos esforzamos por ofrecer un servicio detallado y comprensible para todos nuestros clientes. Tu recomendación es muy apreciada.\n\nSaludos!!",
+      "respuesta": "Hola Nico! Muchas gracias por tus amables palabras. Nos complace saber que nuestro gestor te brindó la paciencia y la claridad necesarias para realizar el trámite. Nos esforzamos por ofrecer un servicio detallado y comprensible para todos nuestros clientes. Tu recomendación es muy apreciada. Saludos!!",
       "fechaRespuesta": "2024-07-30"
     },
     {
@@ -2224,7 +2240,7 @@
       "cliente": "Martina Castillo",
       "estrellas": 4,
       "texto": "Muy atentos siempre!",
-      "respuesta": "Hola Martina! \nMuchas gracias por tu comentario. Nos alegra saber que has encontrado nuestro servicio atento y estamos aquí para ayudarte siempre que lo necesites. Apreciamos tu apoyo y confianza en nosotros! Saludos!!",
+      "respuesta": "Hola Martina! Muchas gracias por tu comentario. Nos alegra saber que has encontrado nuestro servicio atento y estamos aquí para ayudarte siempre que lo necesites. Apreciamos tu apoyo y confianza en nosotros! Saludos!!",
       "fechaRespuesta": "2024-07-30"
     },
     {
@@ -2239,7 +2255,7 @@
       "fecha": "2024-06-26",
       "cliente": "Miriam Andrea Soria",
       "estrellas": 5,
-      "texto": "super recomendable. Excelente  el servicio.",
+      "texto": "super recomendable. Excelente el servicio.",
       "respuesta": "Muchas gracias por tus comentarios!!",
       "fechaRespuesta": "2024-06-27"
     },
@@ -2255,7 +2271,7 @@
       "fecha": "2024-06-18",
       "cliente": "Vivi Rodriguez",
       "estrellas": 5,
-      "texto": "Este gestor encontró en tiempo récord una partida de nacimiento que personalmente dos veces y otras dos por la página web, me decían que no existía en el Reg. Civil San Martón,  sin dudas lo recomiendo.",
+      "texto": "Este gestor encontró en tiempo récord una partida de nacimiento que personalmente dos veces y otras dos por la página web, me decían que no existía en el Reg. Civil San Martón, sin dudas lo recomiendo.",
       "respuesta": "Que alegría!! Muchas gracias por tus comentarios y calificación!! Estamos en contacto!!",
       "fechaRespuesta": "2024-06-27"
     },
@@ -2320,7 +2336,7 @@
       "cliente": "Mariela Fiore",
       "estrellas": 5,
       "texto": "Buen día!..quería agradecer al gestor La Plata por conseguirme un acta de matrimonio en menos de 24 hrs son unos genios y muy linda atenció,totalmente recomendables y de mucha confianza!..mil graciassssss!!por agilizarme las cosas💪💪💪💪",
-      "respuesta": "Muchas gracias Mariela por tus comentarios y calificacion!! un placer haber sido de ayuda!!  Saludos y abrazo!",
+      "respuesta": "Muchas gracias Mariela por tus comentarios y calificacion!! un placer haber sido de ayuda!! Saludos y abrazo!",
       "fechaRespuesta": "2024-05-03"
     },
     {
@@ -2399,7 +2415,7 @@
       "fecha": "2024-03-04",
       "cliente": "Santiago Monteagudo",
       "estrellas": 5,
-      "texto": "Me atendieron super bien y me sentí cómodo con sus respuestas en todo momento, lamentablemente mi partida tenía el sello de la plata pero esta hecha en CABA :(..\n\nAun así los chicos super amables y me devolvieron TODO el dinero 🥰...\n\nLos super recomiendo <3",
+      "texto": "Me atendieron super bien y me sentí cómodo con sus respuestas en todo momento, lamentablemente mi partida tenía el sello de la plata pero esta hecha en CABA :(.. Aun así los chicos super amables y me devolvieron TODO el dinero 🥰... Los super recomiendo <3",
       "respuesta": "Muchas gracias Santi por tus palabras! Exitos con la ciudadanía! Abrazos!",
       "fechaRespuesta": "2024-03-04"
     },
@@ -2407,7 +2423,7 @@
       "fecha": "2024-03-04",
       "cliente": "Sandra BOCANERA",
       "estrellas": 5,
-      "texto": "Excelentes profesionales  atentos y prestos a brindarte orientación. Aclaro esto porque somos particulares y tienen la paciencia de explicarte todo para que comprendas el estado de un expediente. 100% recomendable",
+      "texto": "Excelentes profesionales atentos y prestos a brindarte orientación. Aclaro esto porque somos particulares y tienen la paciencia de explicarte todo para que comprendas el estado de un expediente. 100% recomendable",
       "respuesta": "Muchas gracias Sandra por tomarte el tiempo de contar tu experiencia y calificar! te mando un beso. estamos en contacto!!",
       "fechaRespuesta": "2024-03-04"
     },
@@ -2503,7 +2519,7 @@
       "fecha": "2024-02-20",
       "cliente": "Miriam Juliani",
       "estrellas": 5,
-      "texto": "Excelente gestión! Ágil y responsable. Altamente recomendable.\nSantiago , una atención excelente!",
+      "texto": "Excelente gestión! Ágil y responsable. Altamente recomendable. Santiago , una atención excelente!",
       "respuesta": "Muchas gracias Miriam por tus comentarios y calificación! Seguimos en contacto! Saludos!",
       "fechaRespuesta": "2024-02-20"
     },
@@ -2535,7 +2551,7 @@
       "fecha": "2024-02-09",
       "cliente": "Nahuel Paniagua",
       "estrellas": 5,
-      "texto": "Excelente atención, me resolvió el trámite en el día.\nSuper Recomendable !!! 👌👌👌",
+      "texto": "Excelente atención, me resolvió el trámite en el día. Super Recomendable !!! 👌👌👌",
       "respuesta": "Muchas gracias Nahuel por tus comentarios y calificación! Muchos éxitos en esta nueva etapa! Sean felices 😊",
       "fechaRespuesta": "2024-02-09"
     },
@@ -2576,7 +2592,7 @@
       "cliente": "Maria Alejandra Keulyan",
       "estrellas": 5,
       "texto": "Excelente y responsable, tienen disposición para solucionarte las inquietudes , incluso a distancia. Los recomiendo 100%",
-      "respuesta": "Muchas Gracias  por tus comentarios y calificacion, Ale! Seguimos en contacto!",
+      "respuesta": "Muchas Gracias por tus comentarios y calificacion, Ale! Seguimos en contacto!",
       "fechaRespuesta": "2024-01-04"
     },
     {
@@ -2647,7 +2663,7 @@
       "fecha": "2023-11-22",
       "cliente": "Luci",
       "estrellas": 5,
-      "texto": "Servicio excelente, super atento y rapidez.\nRecomendable 100%.",
+      "texto": "Servicio excelente, super atento y rapidez. Recomendable 100%.",
       "respuesta": "Muchas gracias!",
       "fechaRespuesta": "2023-11-30"
     },
@@ -2695,7 +2711,7 @@
       "fecha": "2023-11-08",
       "cliente": "Pablo Ferreira",
       "estrellas": 5,
-      "texto": "Llamé desde Uruguay a varios gestores porque necesitaba un certificado de defunción .\nMe lo solucionó Adrián, envío la documentación rápido y amablemente....",
+      "texto": "Llamé desde Uruguay a varios gestores porque necesitaba un certificado de defunción . Me lo solucionó Adrián, envío la documentación rápido y amablemente....",
       "respuesta": "Muchas gracias Pablo por tus comentarios y buena predisposición! tmb agradezco tu idea de plasmar en la web que trabajamos con gente de otros países que precisen partidas de la provincia de Buenos Aires. Saludos!!",
       "fechaRespuesta": "2023-11-08"
     },
@@ -2704,15 +2720,15 @@
       "cliente": "Juan Carlos Correa",
       "estrellas": 5,
       "texto": "Excelente atención. Muy eficiente y super rápido. Muy recomendable!",
-      "respuesta": "Muchas gracias Juan Carlos!\nSaludos!!",
+      "respuesta": "Muchas gracias Juan Carlos! Saludos!!",
       "fechaRespuesta": "2023-11-08"
     },
     {
       "fecha": "2023-11-07",
       "cliente": "Hernan Aragones",
       "estrellas": 5,
-      "texto": "Impecable y totalmente recomendable servicio para poder contar con la documentación que necesitamos. Un Genio Santiago cumpliendo en tiempo y forma con la búsqueda y envío.\nAltamente eficiente👍👍👍",
-      "respuesta": "Un placer, Hernán! Muchas gracias por confiar :)  Estaremos en contacto! Saludos!!",
+      "texto": "Impecable y totalmente recomendable servicio para poder contar con la documentación que necesitamos. Un Genio Santiago cumpliendo en tiempo y forma con la búsqueda y envío. Altamente eficiente👍👍👍",
+      "respuesta": "Un placer, Hernán! Muchas gracias por confiar :) Estaremos en contacto! Saludos!!",
       "fechaRespuesta": "2023-11-07"
     },
     {
@@ -2727,7 +2743,7 @@
       "fecha": "2023-10-31",
       "cliente": "silvina daulerio",
       "estrellas": 5,
-      "texto": "Excelente la atención y rapidez para encontrarnos la partida de mí madre en La Plata.\nMil gracias y no dudaría de contratar de nuevo sus servicios",
+      "texto": "Excelente la atención y rapidez para encontrarnos la partida de mí madre en La Plata. Mil gracias y no dudaría de contratar de nuevo sus servicios",
       "respuesta": "Muchas gracias por tus palabras, Silvina! Estamos en contacto!!",
       "fechaRespuesta": "2023-11-01"
     },
@@ -2735,7 +2751,7 @@
       "fecha": "2023-10-30",
       "cliente": "Carolina Gaude",
       "estrellas": 5,
-      "texto": "Realiza de manera excelente su trabajo,  es responsable, honesto y cumple con los tiempos",
+      "texto": "Realiza de manera excelente su trabajo, es responsable, honesto y cumple con los tiempos",
       "respuesta": "Muchas gracias, Caro!",
       "fechaRespuesta": "2023-10-30"
     },
@@ -2815,8 +2831,8 @@
       "fecha": "2023-10-04",
       "cliente": "federico volpi",
       "estrellas": 5,
-      "texto": "Santiago es sumamente atento y extremadamente eficiente en la gestión. Encontró un acta de matrimonio de mi bisabuelo en dos semanas. Había encargado la mis.a tarea a mucha gente y nadie la encontró en más de seis meses buscando en toda la provincia. Santiago es muyyyy groso, gracias a el voy a poder tramitar el reconocimiento de la ciudadanía italiana.\nRecomiendo absolutamente y sin lugar a dudas sus servicios.",
-      "respuesta": "Que Alegría fede!!! Estás cada vez más cerquita!! muchas gracias por tus palabras. Realmente agradecido estoy!  te mando un abrazo! éxitos!",
+      "texto": "Santiago es sumamente atento y extremadamente eficiente en la gestión. Encontró un acta de matrimonio de mi bisabuelo en dos semanas. Había encargado la mis.a tarea a mucha gente y nadie la encontró en más de seis meses buscando en toda la provincia. Santiago es muyyyy groso, gracias a el voy a poder tramitar el reconocimiento de la ciudadanía italiana. Recomiendo absolutamente y sin lugar a dudas sus servicios.",
+      "respuesta": "Que Alegría fede!!! Estás cada vez más cerquita!! muchas gracias por tus palabras. Realmente agradecido estoy! te mando un abrazo! éxitos!",
       "fechaRespuesta": "2023-10-04"
     },
     {
@@ -2871,7 +2887,7 @@
       "fecha": "2023-09-20",
       "cliente": "laura paulauskas",
       "estrellas": 5,
-      "texto": "Excelente atención!! (Herramienta necesaria)  para tener en cuenta, en mi caso para partidas que no encontrábamos para una Sucesion!!",
+      "texto": "Excelente atención!! (Herramienta necesaria) para tener en cuenta, en mi caso para partidas que no encontrábamos para una Sucesion!!",
       "respuesta": "Laura, muchas gracias por tus comentarios y calificación! estamos en contacto!",
       "fechaRespuesta": "2023-09-21"
     },
@@ -2944,7 +2960,7 @@
       "cliente": "Marcela Oyhandy",
       "estrellas": 1,
       "texto": "No recomiendo.No responde cuando tenés un problema.",
-      "respuesta": "Hola Marcela, buenos días. Yo respondi las consultas pertinentes en tiempo y forma hasta el punto que consideré correcto. Cuando el pedido es excesivo o fuera de lugar, no es respondido.\nSaludos",
+      "respuesta": "Hola Marcela, buenos días. Yo respondi las consultas pertinentes en tiempo y forma hasta el punto que consideré correcto. Cuando el pedido es excesivo o fuera de lugar, no es respondido. Saludos",
       "fechaRespuesta": "2024-05-03"
     },
     {
@@ -2991,7 +3007,7 @@
       "fecha": "2023-06-27",
       "cliente": "Silvia Ojeda",
       "estrellas": 5,
-      "texto": "Hola fui atendida muy bien!\nSinceramente es para recomendar\nGracias",
+      "texto": "Hola fui atendida muy bien! Sinceramente es para recomendar Gracias",
       "respuesta": "Muchas gracias Silvia ☺️ un placer!",
       "fechaRespuesta": "2023-06-27"
     },
@@ -3008,7 +3024,7 @@
       "cliente": "Ketty Recarey",
       "estrellas": 5,
       "texto": "Muy agradecida y conforme con el trabajo.",
-      "respuesta": "Muchas gracias Ketty por tomarte el tiempo de comentar y calificar! Un placer haberte ayudado.\nSaludos!",
+      "respuesta": "Muchas gracias Ketty por tomarte el tiempo de comentar y calificar! Un placer haberte ayudado. Saludos!",
       "fechaRespuesta": "2023-06-16"
     },
     {
@@ -3024,14 +3040,14 @@
       "cliente": "Javier Ruiz",
       "estrellas": 5,
       "texto": "Muy calificado y responsable para la satisfaccion del cliente.",
-      "respuesta": "Muchas gracias, Javi! Un placer ayudarte!\nSaludos!",
+      "respuesta": "Muchas gracias, Javi! Un placer ayudarte! Saludos!",
       "fechaRespuesta": "2023-06-14"
     },
     {
       "fecha": "2023-06-13",
       "cliente": "Ferchu",
       "estrellas": 5,
-      "texto": "100% recomendable. Súper rápido, serio y muy agradable.\nMuchísimas gracias Santiago 🙌",
+      "texto": "100% recomendable. Súper rápido, serio y muy agradable. Muchísimas gracias Santiago 🙌",
       "respuesta": "Muchas gracias a vos! te mando un abrazo enorme! saludos!",
       "fechaRespuesta": "2023-06-13"
     },
@@ -3040,14 +3056,14 @@
       "cliente": "Rodrigo Martin Pagnutti",
       "estrellas": 5,
       "texto": "Santiago un GENIO!! Nos realizo el tramite a distancia y nos tuvo mucha paciencia con nuestra insistencia!!! GRACIAS POR CONSEGUIRNOS EL ULTIMO PAPEL!! ITALIA ALLA VAMOOS... Saludos Agustina y Rogrido",
-      "respuesta": "Muchas gracias chicos por el buen trato y por tomarse el tiempo para dejar sus comentarios y calificar el servicio. Muchos éxitos en esta nueva etapa!! Un placer haber podido ayudar con este último granito de arena en lo que respecta al papelerío.\nÉxitos !! Abrazos!",
+      "respuesta": "Muchas gracias chicos por el buen trato y por tomarse el tiempo para dejar sus comentarios y calificar el servicio. Muchos éxitos en esta nueva etapa!! Un placer haber podido ayudar con este último granito de arena en lo que respecta al papelerío. Éxitos !! Abrazos!",
       "fechaRespuesta": "2023-06-12"
     },
     {
       "fecha": "2023-06-09",
       "cliente": "Marcela James",
       "estrellas": 5,
-      "texto": "Excelente atención y desempeño en el trámite solicitado en Arba, solución súper rapida!!\nAgradezco por su atención y amabilidad a Santiago Ippolito.\nSaludos!",
+      "texto": "Excelente atención y desempeño en el trámite solicitado en Arba, solución súper rapida!! Agradezco por su atención y amabilidad a Santiago Ippolito. Saludos!",
       "respuesta": "Muchas gracias Marcela por tus comentarios y calificación. Ha sido un placer poder ayudarte! Abrazo y Saludos!",
       "fechaRespuesta": "2023-06-09"
     },
@@ -3079,7 +3095,7 @@
       "fecha": "2023-05-23",
       "cliente": "julio elias ajras",
       "estrellas": 5,
-      "texto": "Pocas veces fui atendido con tanta profesionalidad  y cortesia, lo recomiendo un 100% ya tengo la partida en mis manos.",
+      "texto": "Pocas veces fui atendido con tanta profesionalidad y cortesia, lo recomiendo un 100% ya tengo la partida en mis manos.",
       "respuesta": "Muchas gracias Julio por tomarte el tiempo para dejar comentarios y calificación. Ha sido un placer. Éxitos!",
       "fechaRespuesta": "2023-05-23"
     },
@@ -3087,7 +3103,7 @@
       "fecha": "2023-05-23",
       "cliente": "Hugo Sposito",
       "estrellas": 5,
-      "texto": "Muy atento Santiago, quede satisfecho con su trabajo muy ordenado y rápido, sin duda cuenta conmigo para cualquier otra diligencia.\nSaludes",
+      "texto": "Muy atento Santiago, quede satisfecho con su trabajo muy ordenado y rápido, sin duda cuenta conmigo para cualquier otra diligencia. Saludes",
       "respuesta": "Muchas gracias por tus comentarios y calificación! Ha sido un placer! Saludos!!",
       "fechaRespuesta": "2023-05-23"
     },
@@ -3104,7 +3120,7 @@
       "cliente": "David Arroyo",
       "estrellas": 5,
       "texto": "La verdad! Agradecido con Santiago!! El trámite salió bien y muy rápido!! Una persona de confianza!! Le agradesco por su labor y compromiso!!",
-      "respuesta": "Muchas gracias David a vos por tu confianza y buena predisposición!!\nAbrazo!!",
+      "respuesta": "Muchas gracias David a vos por tu confianza y buena predisposición!! Abrazo!!",
       "fechaRespuesta": "2023-05-19"
     },
     {
@@ -3159,8 +3175,8 @@
       "fecha": "2023-04-04",
       "cliente": "Susana Paviglianiti",
       "estrellas": 5,
-      "texto": "Fui muy bien atendida,por Santiago Ippolito.Cumplió,con el servicio,que prometió,que fue tramitar la partida de nacimiento de mi madre,en tiempo y forma.\nExcelente trato y atención",
-      "respuesta": "Muchas gracias Susana por tus comentarios y calificación! Un placer haber tratado con vos.\nSaludos!",
+      "texto": "Fui muy bien atendida,por Santiago Ippolito.Cumplió,con el servicio,que prometió,que fue tramitar la partida de nacimiento de mi madre,en tiempo y forma. Excelente trato y atención",
+      "respuesta": "Muchas gracias Susana por tus comentarios y calificación! Un placer haber tratado con vos. Saludos!",
       "fechaRespuesta": "2023-04-04"
     },
     {
@@ -3200,7 +3216,7 @@
       "cliente": "Dmytro Trokhin",
       "estrellas": 5,
       "texto": "Muy buena y rápida atención. Me quedé contento con el servicio de la empresa Gestor La Plata",
-      "respuesta": "Muchas gracias por tus comentarios Dmytro!\nFelicidades en esta nueva etapa 😀",
+      "respuesta": "Muchas gracias por tus comentarios Dmytro! Felicidades en esta nueva etapa 😀",
       "fechaRespuesta": "2023-03-27"
     },
     {
@@ -3239,7 +3255,7 @@
       "fecha": "2023-03-15",
       "cliente": "Jorge Iman",
       "estrellas": 5,
-      "texto": "Excelente Servicio !\nNo escribo recomendaciones porque muchas veces son publicidad encubierta pero en este caso la calidad profesional y personal de Santiago  lo hacen acreedor de 10 estrellas ( si las  hubiese ).",
+      "texto": "Excelente Servicio ! No escribo recomendaciones porque muchas veces son publicidad encubierta pero en este caso la calidad profesional y personal de Santiago lo hacen acreedor de 10 estrellas ( si las hubiese ).",
       "respuesta": "Muchas gracias, Jorge!! 🤠👏👏",
       "fechaRespuesta": "2023-03-15"
     },
@@ -3279,7 +3295,7 @@
       "fecha": "2023-02-17",
       "cliente": "Lorena Muto",
       "estrellas": 5,
-      "texto": "Me comuniqué por un caso puntual sobre una partida perdida en la dictadura y como tenía dudas sobre el trabajo de otro gestor me comuniqué con ellos.\nDe forma desinteresada me averiguo en el registro de La Plata y no me cobro nada, solamente lo hizo para ayudarme.\nSúper Recomendable!!!!!",
+      "texto": "Me comuniqué por un caso puntual sobre una partida perdida en la dictadura y como tenía dudas sobre el trabajo de otro gestor me comuniqué con ellos. De forma desinteresada me averiguo en el registro de La Plata y no me cobro nada, solamente lo hizo para ayudarme. Súper Recomendable!!!!!",
       "respuesta": "Un placer ayudarte, Lorena! Saludos!!",
       "fechaRespuesta": "2023-02-17"
     },
@@ -3303,7 +3319,7 @@
       "fecha": "2023-02-15",
       "cliente": "Gimena Arredondo",
       "estrellas": 5,
-      "texto": "Excelente profesional. Todo muy rápido y despejando todas las dudas. Recomendable 100%\nUna persona muy amable y respetuoso.",
+      "texto": "Excelente profesional. Todo muy rápido y despejando todas las dudas. Recomendable 100% Una persona muy amable y respetuoso.",
       "respuesta": "Muchas gracias! 😃",
       "fechaRespuesta": "2023-02-15"
     },
@@ -3319,7 +3335,7 @@
       "fecha": "2023-02-14",
       "cliente": "Fede Geerken",
       "estrellas": 5,
-      "texto": "La verdad lo contacte por los comentarios.Excelente predisposición y trato para con los clientes. Espero poder hacer seguimiento de mi  necesidad en breve. Muy recomendable",
+      "texto": "La verdad lo contacte por los comentarios.Excelente predisposición y trato para con los clientes. Espero poder hacer seguimiento de mi necesidad en breve. Muy recomendable",
       "respuesta": "Muchísimas gracias!",
       "fechaRespuesta": "2023-02-14"
     },
@@ -3351,7 +3367,7 @@
       "fecha": "2023-02-08",
       "cliente": "Liliana Diaz",
       "estrellas": 5,
-      "texto": "Recomiendo 1000% profesional, amable, ágil, rápido  y eficaz. No se puede pedir nada más",
+      "texto": "Recomiendo 1000% profesional, amable, ágil, rápido y eficaz. No se puede pedir nada más",
       "respuesta": "Muchas gracias!!",
       "fechaRespuesta": "2023-02-08"
     },
@@ -3415,7 +3431,7 @@
       "fecha": "2022-12-08",
       "cliente": "Tomas Ninno",
       "estrellas": 5,
-      "texto": "Excelente la gestión, muy buena predisposición y rápidos!! Me encontraron una partida que estuve años buscando!!\nRecomendados",
+      "texto": "Excelente la gestión, muy buena predisposición y rápidos!! Me encontraron una partida que estuve años buscando!! Recomendados",
       "respuesta": "Muchas gracias Tomás!",
       "fechaRespuesta": "2022-12-08"
     },
@@ -3479,7 +3495,7 @@
       "fecha": "2022-11-22",
       "cliente": "Gabriela Casale",
       "estrellas": 5,
-      "texto": "Excelente. Atencion. Y resultados eficientes. En tiempo récord.\nMuy agradecida.",
+      "texto": "Excelente. Atencion. Y resultados eficientes. En tiempo récord. Muy agradecida.",
       "respuesta": "Muchas gracias Gabriela!",
       "fechaRespuesta": "2022-11-22"
     },
@@ -3527,7 +3543,7 @@
       "fecha": "2022-11-10",
       "cliente": "Nahuel",
       "estrellas": 5,
-      "texto": "Muy conforme con la atención,súper agradecido con la buena predisposición y  fluidez!!!!",
+      "texto": "Muy conforme con la atención,súper agradecido con la buena predisposición y fluidez!!!!",
       "respuesta": "Muchas gracias Nahuel!",
       "fechaRespuesta": "2022-11-10"
     },
@@ -3591,7 +3607,7 @@
       "fecha": "2022-10-24",
       "cliente": "carol arellano",
       "estrellas": 5,
-      "texto": "Excelente atención,  rapidez y eficacia !! Lo recomiendo 100 %%!!!! Gracias chicos,  Gracias Santiago!!",
+      "texto": "Excelente atención, rapidez y eficacia !! Lo recomiendo 100 %%!!!! Gracias chicos, Gracias Santiago!!",
       "respuesta": "Muchas gracias Carol!!",
       "fechaRespuesta": "2022-10-24"
     },
@@ -3607,7 +3623,7 @@
       "fecha": "2022-10-23",
       "cliente": "Luciano Agustín Altamirano",
       "estrellas": 5,
-      "texto": "Excelente servicio, rápido y confiable!\nCompletamente actualizado y al día con el uso de las nuevas tecnologías!",
+      "texto": "Excelente servicio, rápido y confiable! Completamente actualizado y al día con el uso de las nuevas tecnologías!",
       "respuesta": "Muchas gracias Luciano!",
       "fechaRespuesta": "2022-10-23"
     },
@@ -3631,7 +3647,7 @@
       "fecha": "2022-10-19",
       "cliente": "Concepción Lucero",
       "estrellas": 5,
-      "texto": "Estábamos con el tiempo justo para casarnos, nos faltaba un papel importante y Santiago nos solucionó todo con una eficacia, responsabilidad y compromiso increíbles.  Muy agradecidos por la gestión.",
+      "texto": "Estábamos con el tiempo justo para casarnos, nos faltaba un papel importante y Santiago nos solucionó todo con una eficacia, responsabilidad y compromiso increíbles. Muy agradecidos por la gestión.",
       "respuesta": "Muchas gracias!",
       "fechaRespuesta": "2022-10-20"
     },
@@ -3639,7 +3655,7 @@
       "fecha": "2022-10-17",
       "cliente": "monica elisabeth Molgaray",
       "estrellas": 5,
-      "texto": "Excelente,  precios razonables , servicio inmediato y amable .",
+      "texto": "Excelente, precios razonables , servicio inmediato y amable .",
       "respuesta": "Muchas gracias, Mónica!",
       "fechaRespuesta": "2022-10-17"
     },
@@ -3655,7 +3671,7 @@
       "fecha": "2022-10-14",
       "cliente": "Alejandro Ortmann",
       "estrellas": 5,
-      "texto": "Profesional con altos estándares de Idoneidad, Eficiencia y Responsabilidad.\nServicio muy recomendable",
+      "texto": "Profesional con altos estándares de Idoneidad, Eficiencia y Responsabilidad. Servicio muy recomendable",
       "respuesta": "Muchas gracias Alejandro!",
       "fechaRespuesta": "2022-10-14"
     },
@@ -3727,7 +3743,7 @@
       "fecha": "2022-09-23",
       "cliente": "Amalia Vazquez Durante",
       "estrellas": 5,
-      "texto": "Muy buen servicio! Santi es muy responsable y su trabajo es excelente.\nRecomiendo sus servicios!\nLeonardo",
+      "texto": "Muy buen servicio! Santi es muy responsable y su trabajo es excelente. Recomiendo sus servicios! Leonardo",
       "respuesta": "Muchas Gracias!!",
       "fechaRespuesta": "2022-09-24"
     },
@@ -3815,7 +3831,7 @@
       "fecha": "2022-09-12",
       "cliente": "Josefina Odonnell",
       "estrellas": 5,
-      "texto": "El jueves encargue una partida y el viernes ya la tenía.  Un genio este gestor!!!",
+      "texto": "El jueves encargue una partida y el viernes ya la tenía. Un genio este gestor!!!",
       "respuesta": "Muchas Gracias, Josefina! Saludos!",
       "fechaRespuesta": "2022-09-12"
     },
@@ -3863,7 +3879,7 @@
       "fecha": "2022-08-10",
       "cliente": "Jorge Morinigo",
       "estrellas": 5,
-      "texto": "Excelente atención  y rapidez , me soluciono todo e  menos tiempo del esperado.",
+      "texto": "Excelente atención y rapidez , me soluciono todo e menos tiempo del esperado.",
       "respuesta": "Muchas gracias, Jorge!",
       "fechaRespuesta": "2022-08-10"
     },
@@ -3895,7 +3911,7 @@
       "fecha": "2022-05-13",
       "cliente": "Susana Hinz",
       "estrellas": 5,
-      "texto": "El Gestor Santiago Hipólito es muy efectivo en su profesión, muy amable también. Me gestionó en medio dia unos documentos que figuraban como No Encontrados en el Registro Civil de Vicente López.\nEstoy muy conforme con sus servicios. El precio también fue muy adecuado.\nSantiago brinda un Servicio de Gestoria 5 Estrellas",
+      "texto": "El Gestor Santiago Hipólito es muy efectivo en su profesión, muy amable también. Me gestionó en medio dia unos documentos que figuraban como No Encontrados en el Registro Civil de Vicente López. Estoy muy conforme con sus servicios. El precio también fue muy adecuado. Santiago brinda un Servicio de Gestoria 5 Estrellas",
       "respuesta": "Muchas gracias por sus palabras, Susana!",
       "fechaRespuesta": "2022-05-14"
     },
@@ -3936,7 +3952,7 @@
       "cliente": "Santiago Miguel Chiarullo",
       "estrellas": 5,
       "texto": "Me respondió varias consultas con mucha claridad. Trabajó con prolijidad y seriedad. Correcta relación entre la tarea y el costo. Seguramente vuelva a contactarlo.",
-      "respuesta": "Muchas gracias, Santiago.\nEstaremos en contacto.",
+      "respuesta": "Muchas gracias, Santiago. Estaremos en contacto.",
       "fechaRespuesta": "2022-04-30"
     },
     {
@@ -4031,7 +4047,7 @@
       "fecha": "2022-02-16",
       "cliente": "Franco D'Alessio",
       "estrellas": 5,
-      "texto": "Excelente! Lo contraté para conseguir una partida de PBA cuyo trámite estaba estancado. Fue muy amable, estuvo súper pendiente  y resolvió el problema en poco tiempo.",
+      "texto": "Excelente! Lo contraté para conseguir una partida de PBA cuyo trámite estaba estancado. Fue muy amable, estuvo súper pendiente y resolvió el problema en poco tiempo.",
       "respuesta": "¡Muchas gracias, Franco! Un placer ayudarte. Saludos!",
       "fechaRespuesta": "2022-02-16"
     },
@@ -4055,8 +4071,8 @@
       "fecha": "2022-02-04",
       "cliente": "ALDO FABIAN REJALA",
       "estrellas": 5,
-      "texto": "Excelente servicio!  Contacto directo con el dueño de la empresa, trato cordial y eficiente al momento de trabajar! Seguiremos trabajando con ustedes! Saludos, estudio contable Ferrari y asociados.",
-      "respuesta": "¡Muchas gracias Fabián!\nSaludos!",
+      "texto": "Excelente servicio! Contacto directo con el dueño de la empresa, trato cordial y eficiente al momento de trabajar! Seguiremos trabajando con ustedes! Saludos, estudio contable Ferrari y asociados.",
+      "respuesta": "¡Muchas gracias Fabián! Saludos!",
       "fechaRespuesta": "2022-04-30"
     },
     {
