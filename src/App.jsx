@@ -481,7 +481,7 @@ const REVIEWS = [
 ];
 
 const FAQ = [
-  { q: "¿Cómo puedo abonar?", a: "En efectivo (en la oficina, Calle 49 N° 1295, La Plata), por transferencia bancaria o con tarjeta de crédito, en 1 pago o en cuotas, con un link de pago de Mercado Pago que te mandamos por WhatsApp. En gestiones largas, pagos por etapas." },
+  { q: "¿Cómo puedo abonar?", a: "En efectivo, por transferencia bancaria o con tarjeta de crédito, en 1 pago o en cuotas, con un link de pago de Mercado Pago que te mandamos por WhatsApp. En gestiones largas, pagos por etapas." },
   { q: "¿Incluye las tasas y timbrados?", a: "Sí, el precio es final e incluye todos los honorarios y timbrados." },
   { q: "¿Los documentos son oficiales?", a: "Sí. Documentación emitida por los organismos con firma digital y código QR." },
   { q: "¿Cómo recibo el trámite?", a: "PDF por WhatsApp o e-mail. Si el organismo exige papel, coordinamos entrega en mano o mensajería." },
