@@ -2,23 +2,63 @@
   "meta": {
     "negocio": "Gestor La Plata",
     "matricula": "10001 PBA",
-    "total": 510,
+    "total": 515,
     "promedio": 4.98,
     "distribucion": {
       "1": 2,
       "2": 0,
       "3": 0,
       "4": 1,
-      "5": 507
+      "5": 512
     },
-    "conTexto": 461,
-    "respondidas": 505,
+    "conTexto": 465,
+    "respondidas": 510,
     "desde": "2022-02-02",
-    "hasta": "2026-12-08",
+    "hasta": "2026-12-16",
     "fuente": "Google Business Profile vía Google Takeout",
-    "exportado": "2026-12-08"
+    "exportado": "2026-12-16"
   },
   "resenas": [
+    {
+      "fecha": "2026-12-10",
+      "cliente": "andres amundson",
+      "estrellas": 5,
+      "texto": "Servicio impecable. Muy recomendable",
+      "respuesta": "Muchas gracias, Andrés!",
+      "fechaRespuesta": "2026-12-16"
+    },
+    {
+      "fecha": "2026-12-11",
+      "cliente": "Daniel Failacce",
+      "estrellas": 5,
+      "texto": "Precio razonable",
+      "respuesta": "Muchas gracias, Daniel!",
+      "fechaRespuesta": "2026-12-16"
+    },
+    {
+      "fecha": "2026-12-14",
+      "cliente": "Mirta Zalazar",
+      "estrellas": 5,
+      "texto": "",
+      "respuesta": "Muchas gracias, Mirta!",
+      "fechaRespuesta": "2026-12-16"
+    },
+    {
+      "fecha": "2026-12-14",
+      "cliente": "Guadalupe Ardiles Rampi",
+      "estrellas": 5,
+      "texto": "Impecable toda la gestión desde el primer contacto! Santiago es muy amable y profesional. Tuve que realizar un trámite desde Córdoba y me explicó absolutamente todo. Lo recomiendo sin dudas.",
+      "respuesta": "Muchas gracias Guadalupe!! Ha sido un placer tratar contigo! estamos en contacto para futuros trámites. Saludos!!",
+      "fechaRespuesta": "2026-12-16"
+    },
+    {
+      "fecha": "2026-12-16",
+      "cliente": "María Itati Costa",
+      "estrellas": 5,
+      "texto": "Cordialidad y rapidez . Gran atencion , cuando uno precisa celeridad y efectividad en un trámite .",
+      "respuesta": "Muchísimas gracias por tus comentarios y puntaje! Un placer haberte ayudado! estamos en contacto para futuros trámites. Saludos!!",
+      "fechaRespuesta": "2026-12-16"
+    },
     {
       "fecha": "2026-12-07",
       "cliente": "RICHARD Lopez soto",
