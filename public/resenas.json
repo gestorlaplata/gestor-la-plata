@@ -2,23 +2,31 @@
   "meta": {
     "negocio": "Gestor La Plata",
     "matricula": "10001 PBA",
-    "total": 515,
+    "total": 516,
     "promedio": 4.98,
     "distribucion": {
       "1": 2,
       "2": 0,
       "3": 0,
       "4": 1,
-      "5": 512
+      "5": 513
     },
-    "conTexto": 465,
-    "respondidas": 510,
+    "conTexto": 466,
+    "respondidas": 511,
     "desde": "2022-02-02",
     "hasta": "2026-12-16",
     "fuente": "Google Business Profile vía Google Takeout",
     "exportado": "2026-12-16"
   },
   "resenas": [
+    {
+      "fecha": "2026-12-16",
+      "cliente": "Nelly Di massa",
+      "estrellas": 5,
+      "texto": "TRATO EXCELENTE, MUY BUENA ATENCION Y EXPLICACION",
+      "respuesta": "Muchas gracias Nelly por tus comentarios y puntaje!! Que tengas felices fiestas!",
+      "fechaRespuesta": "2026-12-16"
+    },
     {
       "fecha": "2026-12-10",
       "cliente": "andres amundson",
