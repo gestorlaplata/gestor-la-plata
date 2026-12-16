@@ -2,23 +2,31 @@
   "meta": {
     "negocio": "Gestor La Plata",
     "matricula": "10001 PBA",
-    "total": 516,
+    "total": 517,
     "promedio": 4.98,
     "distribucion": {
       "1": 2,
       "2": 0,
       "3": 0,
       "4": 1,
-      "5": 513
+      "5": 514
     },
-    "conTexto": 466,
-    "respondidas": 511,
+    "conTexto": 467,
+    "respondidas": 512,
     "desde": "2022-02-02",
     "hasta": "2026-12-16",
     "fuente": "Google Business Profile vía Google Takeout",
     "exportado": "2026-12-16"
   },
   "resenas": [
+    {
+      "fecha": "2026-12-16",
+      "cliente": "Mario Payeska",
+      "estrellas": 5,
+      "texto": "Rápida y eficiente gestión! Recomendado.",
+      "respuesta": "Muchas gracias Mario por tu comentario! Que tengas felices fiestas!",
+      "fechaRespuesta": "2026-12-16"
+    },
     {
       "fecha": "2026-12-16",
       "cliente": "Nelly Di massa",
