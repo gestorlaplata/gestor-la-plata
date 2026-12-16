@@ -50,11 +50,6 @@
       "permanent": true
     },
     {
-      "source": "/opinar",
-      "destination": "https://g.page/r/CQNyqKDgQJIhEBM/review",
-      "permanent": false
-    },
-    {
       "source": "/review",
       "destination": "https://g.page/r/CQNyqKDgQJIhEBM/review",
       "permanent": false
@@ -207,7 +202,11 @@
   ],
   "rewrites": [
     {
-      "source": "/((?!api|assets|favicon|android-chrome|apple-touch|sitemap|robots|seguimiento).*)",
+      "source": "/opinar",
+      "destination": "/opinar.html"
+    },
+    {
+      "source": "/((?!api|assets|favicon|android-chrome|apple-touch|sitemap|robots|seguimiento|opinar).*)",
       "destination": "/index.html"
     }
   ]
