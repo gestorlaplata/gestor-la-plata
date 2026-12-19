@@ -122,6 +122,8 @@
   .arch .fnue{display:inline-block; margin-left:8px; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:700; background:#DCFCE7; color:#166534; vertical-align:middle}
   @media(max-width:520px){.arch .fil{flex-direction:column; align-items:stretch} .arch .facc{width:100%} .arch .fver,.arch .fbaj{flex:1; text-align:center} .arch .fbaj{text-align:center}}
   .ot{border:1px solid var(--line); border-radius:11px; padding:13px 15px; margin-bottom:9px}
+  .vermas{display:block; width:100%; margin:2px 0 12px; padding:11px 14px; border:1px dashed var(--line); border-radius:11px; background:transparent; font:inherit; font-size:14px; font-weight:600; color:inherit; cursor:pointer}
+  .vermas:hover{border-style:solid}
   .ot .l1{display:flex; justify-content:space-between; align-items:baseline; gap:10px; flex-wrap:wrap}
   .ot .t{font-family:'Poppins',sans-serif; font-weight:600; font-size:14.5px}
   .ot .m{font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:12px; color:var(--slate)}
@@ -266,6 +268,8 @@
     archCap:      ['Todo lo de tus trámites, en un solo lugar. Los guardamos acá para que no tengas que buscarlos en el chat.','Everything from your applications, in one place. We keep it here so you don’t have to dig through the chat.','Tudo dos seus trâmites, em um só lugar. Guardamos aqui para você não ter que procurar no chat.'],
     archivo:      ['Archivo','File','Arquivo'],
     nuevo:        ['Nuevo','New','Novo'],
+    verMas:       ['Ver {a} más','See {a} more','Ver mais {a}'],
+    verMenos:     ['Ver menos','See less','Ver menos'],
     ver:          ['Ver','View','Ver'],
     descargar:    ['Descargar','Download','Baixar'],
     mailTit:      ['¿Preferís que te los mandemos por mail?','Would you rather we email them to you?','Prefere que enviemos por e-mail?'],
@@ -788,6 +792,20 @@
     return (b / 1048576).toFixed(1).replace('.', ',') + ' MB';
   }
 
+  // Mucho para mostrar: se ven los 3 más nuevos y el resto con «Ver más»
+  function plegar(filas, n){
+    if (filas.length <= n) return;
+    var resto = filas.slice(n), abierto = false;
+    resto.forEach(function(f){ f.style.display = 'none'; });
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'vermas';
+    var pinta = function(){ b.textContent = abierto ? T('verMenos') : T('verMas', resto.length); };
+    b.onclick = function(){ abierto = !abierto; resto.forEach(function(f){ f.style.display = abierto ? '' : 'none'; }); pinta(); };
+    pinta();
+    var ult = resto[resto.length - 1];
+    ult.parentNode.insertBefore(b, ult.nextSibling);
+  }
+
   function dibujarArchivos(cont, lista){
     var h2 = document.createElement('h2');
     h2.textContent = T('archTit');
@@ -798,7 +816,7 @@
 
     // Lo mas nuevo se marca, pero solo si de verdad es de los ultimos dias:
     // decirle «Nuevo» a un archivo de hace ocho meses es mentirle.
-    var hoy = new Date();
+    var hoy = new Date(), filas = [];
     for (var i = 0; i < lista.length; i++){
       var a = lista[i];
       var fil = document.createElement('div');
@@ -853,8 +871,9 @@
       acc.appendChild(baj);
 
       fil.appendChild(chk); fil.appendChild(izq); fil.appendChild(acc);
-      cont.appendChild(fil);
+      cont.appendChild(fil); filas.push(fil);
     }
+    plegar(filas, 3);
     dibujarEnvioMail(cont);
   }
 
@@ -998,9 +1017,11 @@
       ? T('otroUno')
       : T('otrosN', otros.length);
     cont.appendChild(h2); cont.appendChild(cap);
+    var filasOt = [];
+    otros = otros.slice().sort(function(x, y){ return String(y.fecha || '').localeCompare(String(x.fecha || '')); });
     otros.forEach(function(o){
       var d = document.createElement('div');
-      d.className = 'ot';
+      d.className = 'ot'; filasOt.push(d);
       var l1 = document.createElement('div');
       l1.className = 'l1';
       var t = document.createElement('span');
@@ -1033,6 +1054,7 @@
       }
       cont.appendChild(d);
     });
+    plegar(filasOt, 3);
   }
 
   function buscarClave(k){
