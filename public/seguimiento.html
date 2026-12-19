@@ -792,7 +792,7 @@
     return (b / 1048576).toFixed(1).replace('.', ',') + ' MB';
   }
 
-  // Mucho para mostrar: se ven los 3 más nuevos y el resto con «Ver más»
+  // Mucho para mostrar: se ven los 4 más nuevos y el resto con «Ver más»
   function plegar(filas, n){
     if (filas.length <= n) return;
     var resto = filas.slice(n), abierto = false;
@@ -873,7 +873,7 @@
       fil.appendChild(chk); fil.appendChild(izq); fil.appendChild(acc);
       cont.appendChild(fil); filas.push(fil);
     }
-    plegar(filas, 3);
+    plegar(filas, 4);
     dibujarEnvioMail(cont);
   }
 
@@ -1054,7 +1054,7 @@
       }
       cont.appendChild(d);
     });
-    plegar(filasOt, 3);
+    plegar(filasOt, 4);
   }
 
   function buscarClave(k){
